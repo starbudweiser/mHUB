@@ -1,5 +1,5 @@
 {
- "version": 1795739805,
+ "version": 1796061109,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -169,6 +169,22 @@
     "it": "Memorizza e ripristina la posizione di icone e finestre in base agli schermi collegati."
    },
    "repo": "mDESK"
+  },
+  {
+   "id": "mKVMP4",
+   "name": "mKVMP4",
+   "bundleId": "fr.stephan.mkvmp4",
+   "category": "creative",
+   "desc": {
+    "fr": "Convertit tes fichiers MKV en MP4 sans réencoder la vidéo, avec une file pour des centaines de fichiers. Mode rapide ou compatibilité parfaite (audio en AAC), sous-titres texte et chapitres gardés.",
+    "en": "Converts your MKV files to MP4 without re-encoding the video, with a queue for hundreds of files. Fast or maximum compatibility mode (AAC audio), text subtitles and chapters kept.",
+    "es": "Convierte tus archivos MKV a MP4 sin recodificar el vídeo, con una cola para cientos de archivos. Modo rápido o máxima compatibilidad (audio AAC), conserva subtítulos de texto y capítulos.",
+    "it": "Converte i tuoi file MKV in MP4 senza ricodificare il video, con una coda per centinaia di file. Modalità veloce o massima compatibilità (audio AAC), sottotitoli di testo e capitoli mantenuti."
+   },
+   "cats": [
+    "video"
+   ],
+   "repo": "mKVMP4"
   },
   {
    "id": "mLINKS",

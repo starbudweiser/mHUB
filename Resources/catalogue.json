@@ -1,5 +1,5 @@
 {
- "version": 1796061109,
+ "version": 1796079066,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -344,6 +344,19 @@
     "video"
    ],
    "repo": "mTAPES"
+  },
+  {
+   "id": "mTORRENT",
+   "name": "mTORRENT",
+   "bundleId": "fr.stephan.mtorrent",
+   "category": "files",
+   "desc": {
+    "fr": "Cherche des torrents sur plusieurs sources et les télécharge avec le moteur Transmission embarqué. Bandes-annonces, conversion MKV vers MP4 et EPUB, envoi vers Kobo. macOS 27 ou plus récent.",
+    "en": "Searches several sources for torrents and downloads them with the bundled Transmission engine. Trailers, MKV to MP4 and EPUB conversion, Kobo transfer. macOS 27 or later.",
+    "es": "Busca torrents en varias fuentes y los descarga con el motor Transmission integrado. Tráilers, conversión de MKV a MP4 y EPUB, envío a Kobo. macOS 27 o posterior.",
+    "it": "Cerca torrent su più fonti e li scarica con il motore Transmission integrato. Trailer, conversione da MKV a MP4 e in EPUB, invio a Kobo. macOS 27 o successivo."
+   },
+   "repo": "mTORRENT"
   },
   {
    "id": "mUGGINFACE",

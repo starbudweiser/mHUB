@@ -1,5 +1,5 @@
 {
- "version": 1796079066,
+ "version": 1796079619,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -315,6 +315,22 @@
     "it": "Note da scrivania impilabili, cifrate e sempre a portata di mano: liste di controllo, Markdown, calcolo intelligente e promemoria."
    },
    "repo": "mSTICK"
+  },
+  {
+   "id": "mTHEATER",
+   "name": "mTHEATER",
+   "bundleId": "fr.stephan.mtheater",
+   "category": "creative",
+   "desc": {
+    "fr": "Les prochaines sorties de films et de séries, en grille d'affiches ou en calendrier, avec synopsis, distribution et bandes-annonces lues dans l'appli. Affiches et vidéos viennent des portails de la langue choisie.",
+    "en": "Upcoming movies and series in a poster grid or a calendar, with synopsis, cast and trailers played inside the app. Posters and videos come from the portals of the language you choose.",
+    "es": "Los próximos estrenos de películas y series, en cuadrícula de carteles o en calendario, con sinopsis, reparto y tráileres dentro de la app. Carteles y vídeos proceden de los portales del idioma elegido.",
+    "it": "Le prossime uscite di film e serie, in griglia di locandine o in calendario, con trama, cast e trailer riprodotti nell'app. Locandine e video vengono dai portali della lingua scelta."
+   },
+   "cats": [
+    "video"
+   ],
+   "repo": "mTHEATER"
   },
   {
    "id": "mTAB",

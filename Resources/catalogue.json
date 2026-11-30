@@ -1,5 +1,5 @@
 {
- "version": 1796079619,
+ "version": 1796081253,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -460,6 +460,23 @@
     "files"
    ],
    "category": "files"
+  },
+  {
+   "id": "mETAS",
+   "name": "mETAS",
+   "bundleId": "fr.stephan.metas",
+   "desc": {
+    "fr": "Modifie les métadonnées des vidéos MP4 et M4V : distribution, résumés, affiche, chapitres et sous-titres, avec recherche des films.",
+    "en": "Edit the metadata of MP4 and M4V videos: cast, summaries, cover art, chapters and subtitles, with movie search.",
+    "es": "Edita los metadatos de vídeos MP4 y M4V: reparto, descripciones, carátula, capítulos y subtítulos, con búsqueda de películas.",
+    "it": "Modifica i metadati dei video MP4 e M4V: cast, descrizioni, copertina, capitoli e sottotitoli, con ricerca dei film."
+   },
+   "repo": "mETAS",
+   "auto": true,
+   "cats": [
+    "video"
+   ],
+   "category": "creative"
   },
   {
    "id": "mKOBO",

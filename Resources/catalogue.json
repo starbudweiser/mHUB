@@ -1,5 +1,5 @@
 {
- "version": 1796081253,
+ "version": 1796081784,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -276,6 +276,23 @@
     "it": "Ritocco foto in blocco: ridimensiona, ritaglia, filigrana e converti formato, con il trascinamento."
    },
    "repo": "mSIZER"
+  },
+  {
+   "id": "mSNAP",
+   "name": "mSNAP",
+   "bundleId": "fr.stephan.msnap",
+   "category": "creative",
+   "desc": {
+    "fr": "Capture une image à la frame près depuis une vidéo (Finder, Photos ou lien HTTP), l'enregistre en PNG, JPEG, HEIF ou TIFF avec ses métadonnées et l'agrandit en 2× ou 4× avec une IA locale. Extraction par lot, GIF animé et MP4 en boucle. Apple Silicon.",
+    "en": "Captures a frame-accurate still from a video (Finder, Photos or HTTP link), saves it as PNG, JPEG, HEIF or TIFF with its metadata and upscales it 2× or 4× with local AI. Batch extraction, animated GIF and looping MP4. Apple Silicon.",
+    "es": "Captura un fotograma exacto de un vídeo (Finder, Fotos o enlace HTTP), lo guarda en PNG, JPEG, HEIF o TIFF con sus metadatos y lo amplía 2× o 4× con IA local. Extracción por lotes, GIF animado y MP4 en bucle. Apple Silicon.",
+    "it": "Cattura un fotogramma preciso da un video (Finder, Foto o link HTTP), lo salva in PNG, JPEG, HEIF o TIFF con i suoi metadati e lo ingrandisce 2× o 4× con IA locale. Estrazione in blocco, GIF animata e MP4 in loop. Apple Silicon."
+   },
+   "cats": [
+    "video",
+    "creative"
+   ],
+   "repo": "mSNAP"
   },
   {
    "id": "mSPACES",

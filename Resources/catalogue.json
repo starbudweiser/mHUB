@@ -1,5 +1,5 @@
 {
- "version": 1796127167,
+ "version": 1796127189,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -293,6 +293,19 @@
     "creative"
    ],
    "repo": "mSNAP"
+  },
+  {
+   "id": "mSCREENS",
+   "name": "mSCREENS",
+   "bundleId": "com.starbudweiser.mSCREENS",
+   "category": "system",
+   "desc": {
+    "fr": "Disposition des écrans et profils, luminosité, contraste, volume et entrée vidéo par DDC/CI, résolutions et rotation, outils pour un duo large + portrait, et correction des menus qui s'ouvrent loin de leur icône.",
+    "en": "Screen arrangement and profiles, brightness, contrast, volume and video input over DDC/CI, resolutions and rotation, tools for a wide and portrait pair, and a fix for menus that open far from their icon.",
+    "es": "Disposición de pantallas y perfiles, brillo, contraste, volumen y entrada de vídeo por DDC/CI, resoluciones y rotación, herramientas para un dúo de pantalla ancha y vertical, y corrección de los menús que se abren lejos de su icono.",
+    "it": "Disposizione degli schermi e profili, luminosità, contrasto, volume e ingresso video via DDC/CI, risoluzioni e rotazione, strumenti per la coppia schermo largo e verticale, e correzione dei menu che si aprono lontano dalla loro icona."
+   },
+   "repo": "mSCREENS"
   },
   {
    "id": "mSPACES",

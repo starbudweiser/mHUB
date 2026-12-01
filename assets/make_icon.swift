@@ -12,7 +12,8 @@ func c(_ h: UInt32) -> NSColor { NSColor(srgbRed: CGFloat((h >> 16) & 0xff) / 25
 let inset: CGFloat = 100
 let rect = NSRect(x: inset, y: inset, width: S - 2 * inset, height: S - 2 * inset)
 let bg = NSBezierPath(roundedRect: rect, xRadius: 185, yRadius: 185)
-NSGradient(starting: c(0x2b2b33), ending: c(0x131316))!.draw(in: bg, angle: -90)
+c(0x232327).setFill()
+bg.fill()
 
 let center = NSPoint(x: S / 2, y: S / 2)
 c(0xf5b800).setFill()

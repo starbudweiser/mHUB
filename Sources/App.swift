@@ -27,7 +27,8 @@ enum Windows {
     static func showSettings() {
         if settings == nil {
             let w = NSWindow(contentRect: .zero, styleMask: [.titled, .closable], backing: .buffered, defer: false)
-            w.title = L.t("set.title")
+            w.title = L.t("set.title"); w.backgroundColor = T.bgNS
+            w.titlebarAppearsTransparent = NSApp.effectiveAppearance.bestMatch(from: [.darkAqua, .aqua]) != .darkAqua   // clair sable jusque dans la barre de titre
             w.isReleasedWhenClosed = false
             let host = NSHostingView(rootView: SettingsView().environmentObject(Store.shared))
             w.contentView = host

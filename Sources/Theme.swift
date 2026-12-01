@@ -14,25 +14,32 @@ enum T {
             NSColor(hex: ap.bestMatch(from: [.darkAqua, .aqua]) == .darkAqua ? dark : light)
         })
     }
-    static let bg = dyn(0x131316, 0xf1f1f5)
-    static let card = dyn(0x232327, 0xffffff)
-    static let ctl = dyn(0x2c2c31, 0xe8e8ef)
-    static let text = dyn(0xf5f5f7, 0x1c1c22)
-    static let text2 = dyn(0x98989f, 0x6b6b78)
-    static let acc = dyn(0x0a84ff, 0x6a5af0)
-    static let ok = dyn(0x30d158, 0x2fb36a)
-    static let warn = dyn(0xff9f0a, 0xe08a00)
-    static let bad = dyn(0xff453a, 0xd93025)
+    static let bg = dyn(0x131316, 0xece3d0)
+    static let card = dyn(0x232327, 0xf7f1e3)
+    /// Barre du haut et barre latérale : surface claire du sable ; le sombre garde le fond.
+    static let chrome = dyn(0x131316, 0xf7f1e3)
+    /// Encadré posé dans la barre latérale.
+    static let chromeCard = dyn(0x232327, 0xefe7d3)
+    static let ctl = dyn(0x2c2c31, 0xe1d6bd)
+    static let text = dyn(0xf5f5f7, 0x2b2619)
+    static let text2 = dyn(0x98989f, 0x5c533d)
+    static let acc = dyn(0x0a84ff, 0x0369a1)
+    /// Filtre choisi : aplat d'accent en sombre, ligne choisie neutre sur le sable.
+    static let selFill = dyn(0x0a84ff, 0xdbcdae)
+    static let selFillText = dyn(0xffffff, 0x2b2619)
+    static let ok = dyn(0x30d158, 0x276038)
+    static let warn = dyn(0xff9f0a, 0x764b06)
+    static let bad = dyn(0xff453a, 0x9e2c1b)
     /// Couleur du logo mHUB : le « m » du nom la prend dans les fenêtres.
     static let brand = Color(nsColor: NSColor(hex: 0xf5b800))
     static let brandNS = NSColor(hex: 0xf5b800)
     static func dynNS(_ dark: UInt32, _ light: UInt32) -> NSColor {
         NSColor(name: nil) { ap in NSColor(hex: ap.bestMatch(from: [.darkAqua, .aqua]) == .darkAqua ? dark : light) }
     }
-    static let accNS = dynNS(0x0a84ff, 0x6a5af0)
-    static let bgNS = dynNS(0x131316, 0xf1f1f5)
-    static let textNS = dynNS(0xf5f5f7, 0x1c1c22)
-    static let text2NS = dynNS(0x98989f, 0x6b6b78)
+    static let accNS = dynNS(0x0a84ff, 0x0369a1)
+    static let bgNS = dynNS(0x131316, 0xece3d0)
+    static let textNS = dynNS(0xf5f5f7, 0x2b2619)
+    static let text2NS = dynNS(0x98989f, 0x5c533d)
 
     /// Mélange deux couleurs hexadécimales (t = part de la seconde).
     static func mix(_ a: UInt32, _ b: UInt32, _ t: Double) -> UInt32 {
@@ -44,11 +51,11 @@ enum T {
     }
     // Survol et sélection sans encadré ni teinte (Socle, règle du 26/11/2026) : seul le fond change,
     // un cran (survol, surface-hover) ou deux (sélection, surface-selected) plus clair en sombre, plus foncé en clair.
-    static let hover = dyn(0x2c2c31, 0xf6f6f9)
-    static let sel = dyn(0x35353a, 0xe8e8ee)
-    static let selCtl = dyn(0x44444a, 0xdadae2)
-    static let selText2 = dyn(0xa4a4ab, 0x5f5f6b)
-    static let selOk = dyn(0x30d158, 0x2fb36a)
+    static let hover = dyn(0x2c2c31, 0xe6dbc0)
+    static let sel = dyn(0x35353a, 0xdbcdae)
+    static let selCtl = dyn(0x44444a, 0xcdbf9f)
+    static let selText2 = dyn(0xa4a4ab, 0x5f553e)
+    static let selOk = dyn(0x30d158, 0x276038)
 
     static let rBox: CGFloat = 20     // arrondi des cartes et panneaux
     static let rCtl: CGFloat = 12     // arrondi des boutons et champs

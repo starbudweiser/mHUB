@@ -47,7 +47,6 @@ struct PreviewImage: View {
                 }
                 .clipShape(UnevenRoundedRectangle(topLeadingRadius: 14, bottomLeadingRadius: 14, bottomTrailingRadius: 14, topTrailingRadius: 14))
                 .overlay(RoundedRectangle(cornerRadius: 14).stroke(T.text.opacity(0.1), lineWidth: 1))
-                .mask(LinearGradient(stops: [.init(color: .black, location: 0.7), .init(color: .clear, location: 1)], startPoint: .top, endPoint: .bottom))
                 .transition(.opacity)
             }
         }

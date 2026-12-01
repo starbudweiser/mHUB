@@ -9,6 +9,7 @@ enum Filter: Hashable {
 
 struct RootView: View {
     @EnvironmentObject private var store: Store
+    @Environment(\.colorScheme) private var scheme
     @State private var filter: Filter = .all
     @State private var search = ""
     @State private var sortByStatus = false
@@ -57,7 +58,7 @@ struct RootView: View {
                         }
                         DetailView(app: selectedApp).frame(width: 320)
                     }
-                    .padding(.horizontal, 16).padding(.bottom, 16)
+                    .padding(.horizontal, 16).padding(.bottom, 16).padding(.top, scheme == .light ? 14 : 0)
                 }
             }
         }
@@ -123,6 +124,7 @@ struct TopBar: View {
             Button { Windows.showSettings() } label: { Image(systemName: "gearshape") }.buttonStyle(HubButtonStyle())
         }
         .padding(.leading, 84).padding(.trailing, 16).padding(.top, 6).padding(.bottom, 10)
+        .background(T.chrome)
     }
 }
 
@@ -154,9 +156,10 @@ struct Sidebar: View {
                 }
             }
             .multilineTextAlignment(.center).frame(maxWidth: .infinity, alignment: .center).padding(12)
-            .background(T.card, in: RoundedRectangle(cornerRadius: T.rBox))
+            .background(T.chromeCard, in: RoundedRectangle(cornerRadius: T.rBox))
         }
         .padding(14).frame(width: 224)
+        .background(T.chrome, ignoresSafeAreaEdges: [])
     }
 
     private func header(_ s: String) -> some View {
@@ -174,8 +177,8 @@ struct Sidebar: View {
                     .contentTransition(.numericText(value: Double(count))).animation(.snappy(duration: 0.25), value: count)
             }
             .padding(.horizontal, 10).padding(.vertical, 7)
-            .foregroundStyle(filter == f ? Color.white : T.text)
-            .background(filter == f ? T.acc : Color.clear, in: RoundedRectangle(cornerRadius: T.rCtl))
+            .foregroundStyle(filter == f ? T.selFillText : T.text)
+            .background(filter == f ? T.selFill : Color.clear, in: RoundedRectangle(cornerRadius: T.rCtl))
             .contentShape(Rectangle())
         }.buttonStyle(.plain)
     }

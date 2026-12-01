@@ -1,5 +1,5 @@
 {
- "version": 1796081784,
+ "version": 1796127167,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -429,6 +429,23 @@
     "it": "Note personali in testo ricco, fissabili e sempre a portata di mano, ispirate a Tot."
    },
    "repo": "qNOTES"
+  },
+  {
+   "id": "mVIEW",
+   "name": "mVIEW",
+   "bundleId": "fr.stephan.mview",
+   "category": "creative",
+   "desc": {
+    "fr": "Visionneuse d'images légère : chaque image a sa fenêtre, avec son zoom et sa position. Mosaïque, zoom lié pour comparer, vignettes du dossier, GIF et WebP animés, PDF et RAW. Choix des extensions ouvertes au double-clic.",
+    "en": "A lightweight image viewer: every picture gets its own window, zoom and position. Tiling, linked zoom to compare, folder thumbnails, animated GIF and WebP, PDF and RAW. Pick which extensions open on double-click.",
+    "es": "Un visor de imágenes ligero: cada imagen tiene su ventana, con su zoom y su posición. Mosaico, zoom enlazado para comparar, miniaturas de la carpeta, GIF y WebP animados, PDF y RAW. Elige qué extensiones abre con doble clic.",
+    "it": "Un visualizzatore di immagini leggero: ogni immagine ha la sua finestra, con zoom e posizione propri. Mosaico, zoom collegato per confrontare, miniature della cartella, GIF e WebP animate, PDF e RAW. Scegli quali estensioni aprire con il doppio clic."
+   },
+   "cats": [
+    "creative",
+    "files"
+   ],
+   "repo": "mVIEW"
   },
   {
    "id": "wCLAUDE",

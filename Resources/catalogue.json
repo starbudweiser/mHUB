@@ -1,5 +1,5 @@
 {
- "version": 1796127189,
+ "version": 1796133027,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -198,6 +198,19 @@
     "it": "App, cartelle, file e link web a un clic nella barra dei menu, organizzati a modo tuo."
    },
    "repo": "mLINKS"
+  },
+  {
+   "id": "mMOUSE",
+   "name": "mMOUSE",
+   "bundleId": "fr.stephan.mmouse",
+   "category": "system",
+   "desc": {
+    "fr": "Règle tes souris sous macOS : sens de la molette et distance par cran, vitesse et accélération du pointeur, actions des boutons. La détection relève ce qu'envoie chaque bouton pour que tu puisses le réaffecter. Les trackpads restent tels quels. L'appli peut démarrer avec la session et bloquer Logi Options+, de façon réversible.",
+    "en": "Sets up your mice on macOS: wheel direction and distance per notch, pointer speed and acceleration, button actions. Button detection records what each control sends so you can reassign it. Trackpads are left alone. The app can start at login and block Logi Options+, reversibly.",
+    "es": "Configura tus ratones en macOS: sentido de la rueda y distancia por muesca, velocidad y aceleración del puntero, acciones de los botones. La detección registra lo que envía cada botón para que puedas reasignarlo. Los trackpads se quedan como están. La app puede arrancar con la sesión y bloquear Logi Options+ de forma reversible.",
+    "it": "Regola i tuoi mouse su macOS: direzione della rotella e distanza per scatto, velocità e accelerazione del puntatore, azioni dei pulsanti. Il rilevamento registra cosa invia ogni pulsante, così puoi riassegnarlo. I trackpad restano come sono. L'app può avviarsi con la sessione e bloccare Logi Options+ in modo reversibile."
+   },
+   "repo": "mMOUSE"
   },
   {
    "id": "mPARLE",

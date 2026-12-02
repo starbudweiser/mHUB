@@ -1,0 +1,15 @@
+{
+  "nom": "mHUB",
+  "lettre": 0,
+  "accent": "#f5b800",
+  "version": "1.3.5",
+  "date": ["2 décembre 2026", "December 2, 2026"],
+  "collection": "DESKTOP MAC TOOLKIT",
+  "auteurs": "Starbudweiser & Claude Code (Anthropic)",
+  "licence": "MIT",
+  "depot": "github.com/starbudweiser/mHUB",
+  "icone": "../../assets/icon-1024.png",
+  "img": "../img",
+  "sortie": "..",
+  "documents": ["presentation", "interface"]
+}

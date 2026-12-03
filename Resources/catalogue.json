@@ -1,5 +1,5 @@
 {
- "version": 1796133027,
+ "version": 1796304793,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -263,6 +263,19 @@
     "it": "Menu circolare che si apre sotto il puntatore: avvia e cambia app, controlla la musica, in moduli configurabili."
    },
    "repo": "mPIE"
+  },
+  {
+   "id": "mSIGNS",
+   "name": "mSIGNS",
+   "bundleId": "fr.stephan.msigns",
+   "category": "comms",
+   "desc": {
+    "fr": "Atelier de signatures mail HTML hors ligne : 30 modèles, studio photo et calligraphie, installation directe dans Apple Mail et export vers 8 clients.",
+    "en": "Offline HTML email signature studio: 30 templates, photo and calligraphy studio, direct Apple Mail install and export to 8 clients.",
+    "es": "Estudio de firmas de correo HTML sin conexión: 30 plantillas, estudio de foto y caligrafía, instalación directa en Apple Mail y exportación a 8 clientes.",
+    "it": "Studio di firme email HTML offline: 30 modelli, studio foto e calligrafia, installazione diretta in Apple Mail ed esportazione verso 8 client."
+   },
+   "repo": "mSIGNS"
   },
   {
    "id": "mSILENCE",

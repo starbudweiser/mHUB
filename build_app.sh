@@ -31,7 +31,7 @@ if [ -n "${TEST:-}" ]; then
   NO_INSTALL=1
 fi
 
-SIGN="/Volumes/SKYRIM/TOOLS/MAC/_tools/sign_app.sh"
+SIGN="/Volumes/OWC 6To/TAF/DEV/_TOOLS/sign_app.sh"
 if [ -x "$SIGN" ]; then "$SIGN" "$APP"; else codesign --force --deep -s - "$APP"; fi
 
 if [ -z "${DEV:-}" ] && [ -z "${NO_INSTALL:-}" ]; then

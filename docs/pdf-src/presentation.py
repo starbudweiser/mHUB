@@ -19,8 +19,8 @@ d.add(title(("Présentation", "Overview"), ("Quatre raisons de l'utiliser", "Fou
               "The whole toolkit in one place", "42 apps, each described in one sentence, sorted into eight categories, with search and sorting. Installing takes one click, with no trip to GitHub."),
              ("Mises à jour centralisées", "Une vérification par jour, installation automatique en option. Une appli ouverte n'est jamais remplacée sans votre accord.",
               "Centralized updates", "One check per day, optional automatic install. An open app is never replaced without your go-ahead."),
-             ("Intégré à macOS", "Les applis vont dans « Applications Personnelles », leur signature Developer ID est vérifiée, mHUB peut s'ouvrir à la session et parle français, anglais, espagnol et italien.",
-              "Built into macOS", "Apps go into “Applications Personnelles”, their Developer ID signature is checked, mHUB can open at login and speaks French, English, Spanish and Italian.")]),
+             ("Intégré à macOS", "Les applis vont dans le dossier choisi dans les réglages, leur signature Developer ID est vérifiée, mHUB peut s'ouvrir à la session et parle français, anglais, espagnol et italien.",
+              "Built into macOS", "Apps go into the folder you choose in Settings, their Developer ID signature is checked, mHUB can open at login and speaks French, English, Spanish and Italian.")]),
       ("Présentation", "Overview"))
 
 d.add(title(("Fenêtre", "Window"), ("La bibliothèque d'un coup d'œil", "The library at a glance")) +

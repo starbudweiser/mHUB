@@ -2,7 +2,7 @@
 
 ## About
 
-**mHUB** is the hub of the **DESKTOP MAC TOOLKIT**: one menu bar icon to install, update, launch and reach the settings of every toolkit app. Apps are downloaded from their public GitHub releases, verified (Developer ID signature, same team) and installed in `~/Applications/Applications Personnelles`.
+**mHUB** is the hub of the **DESKTOP MAC TOOLKIT**: one menu bar icon to install, update, launch and reach the settings of every toolkit app. Apps are downloaded from their public GitHub releases, verified (Developer ID signature, same team) and installed in the folder of your choice, set in mHUB's Settings.
 
 Made by Starbudweiser & Claude Code (Anthropic). MIT License. Provided as is, without warranty.
 

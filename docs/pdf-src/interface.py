@@ -67,7 +67,7 @@ d.opener("3", ("Les réglages", "Settings"),
 
 d.add(title(("Réglages", "Settings"), ("Une ligne par réglage", "One row per setting")) +
       shot_side("reglages",
-                "<ol class='legend'><li>Présence : Dock, barre des menus ou les deux.</li><li>Installation automatique des mises à jour, jamais pendant qu'une appli est ouverte.</li><li>Vérification quotidienne ou manuelle.</li><li>Dossier d'installation, par défaut « Applications Personnelles ».</li><li>Ouverture de mHUB à la session.</li><li>Mise à jour de mHUB lui-même.</li><li>Soutien facultatif au projet.</li><li>Version et fenêtre « À propos ».</li></ol>",
-                "<ol class='legend'><li>Presence: Dock, menu bar or both.</li><li>Automatic install of updates, never while an app is open.</li><li>Daily or manual checks.</li><li>Install folder, “Applications Personnelles” by default.</li><li>Open mHUB at login.</li><li>Update of mHUB itself.</li><li>Optional support for the project.</li><li>Version and the “About” window.</li></ol>",
+                "<ol class='legend'><li>Présence : Dock, barre des menus ou les deux.</li><li>Installation automatique des mises à jour, jamais pendant qu'une appli est ouverte.</li><li>Vérification quotidienne ou manuelle.</li><li>Dossier d'installation, au choix.</li><li>Ouverture de mHUB à la session.</li><li>Mise à jour de mHUB lui-même.</li><li>Soutien facultatif au projet.</li><li>Version et fenêtre « À propos ».</li></ol>",
+                "<ol class='legend'><li>Presence: Dock, menu bar or both.</li><li>Automatic install of updates, never while an app is open.</li><li>Daily or manual checks.</li><li>Install folder of your choice.</li><li>Open mHUB at login.</li><li>Update of mHUB itself.</li><li>Optional support for the project.</li><li>Version and the “About” window.</li></ol>",
                 width="70mm"),
       ("Réglages", "Settings"))

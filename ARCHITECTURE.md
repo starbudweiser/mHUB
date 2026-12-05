@@ -14,7 +14,7 @@ Le Hub ne héberge pas les applis : chaque appli reste un processus indépendant
 |---|---|
 | `Catalog` | Lit `catalogue.json` (id, nom, bundle id, dépôt GitHub, catégorie, descriptions fr/en/es/it, icône, macOS minimum, schéma d'URL). Copie locale en cache, mise à jour avec le Hub. |
 | `Scanner` | Détecte les applis installées par bundle id (LaunchServices) et lit leur version dans l'Info.plist. |
-| `Installer` | Dernière release GitHub → télécharge le `.zip` → vérifie la signature Developer ID (même équipe) et la notarisation → copie dans `~/Applications/Applications Personnelles` → retire la quarantaine. Annulation, reprise, erreurs lisibles. |
+| `Installer` | Dernière release GitHub → télécharge le `.zip` → vérifie la signature Developer ID (même équipe) et la notarisation → copie dans le dossier d'installation choisi dans les réglages → retire la quarantaine. Annulation, reprise, erreurs lisibles. |
 | `Updater` | Vérification quotidienne ; compare versions ; « Tout mettre à jour » ; jamais pendant qu'une appli tourne (propose « Quitter et mettre à jour »). Option « installer automatiquement ». Se met aussi à jour lui-même (modèle `mBACKUP/Sources/Updater.swift`). |
 | `AppControl` | Ouvrir, quitter, lancer à l'ouverture de session, ouvrir les réglages (voir contrat). |
 | `Presence` | Icône unique en barre des menus (bouton + `menu.popUp` sous l'icône, jamais `statusItem.menu`), préférence Dock / barre / les deux (modèle `hERALD/Sources/Presence.swift`). |

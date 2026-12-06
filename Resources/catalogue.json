@@ -1,23 +1,23 @@
 {
- "version": 1796363783,
+ "version": 1796598287,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
   {
-   "id": "mFRAMES",
-   "name": "mFRAMES",
-   "bundleId": "fr.stephan.mframes",
+   "id": "mREVIEW",
+   "name": "mREVIEW",
+   "bundleId": "fr.stephan.mreview",
    "category": "creative",
    "desc": {
-    "fr": "Review et annotation en direct avec un client : vidéo, images, PDF, chiffré de bout en bout.",
-    "en": "Live review and annotation with a client: video, images, PDF, end-to-end encrypted.",
-    "es": "Revisión y anotación en directo con un cliente: vídeo, imágenes, PDF, cifrado de extremo a extremo.",
-    "it": "Revisione e annotazione in diretta con un cliente: video, immagini, PDF, cifratura end-to-end."
+    "fr": "Review universelle avec un client : photos, vidéos et documents, annotations en direct, chiffré de bout en bout. Ex-mFRAMES.",
+    "en": "Universal review with a client: photos, videos and documents, live annotations, end-to-end encrypted. Formerly mFRAMES.",
+    "es": "Revisión universal con un cliente: fotos, vídeos y documentos, anotaciones en directo, cifrado de extremo a extremo. Antes mFRAMES.",
+    "it": "Revisione universale con un cliente: foto, video e documenti, annotazioni in diretta, cifratura end-to-end. Prima mFRAMES."
    },
    "cats": [
     "video"
    ],
-   "repo": "mFRAMES"
+   "repo": "mREVIEW"
   },
   {
    "id": "mFONTS",
@@ -169,6 +169,19 @@
     "it": "Memorizza e ripristina la posizione di icone e finestre in base agli schermi collegati."
    },
    "repo": "mDESK"
+  },
+  {
+   "id": "mGIT",
+   "name": "mGIT",
+   "bundleId": "fr.stephan.mgit",
+   "category": "system",
+   "desc": {
+    "fr": "Client Git natif macOS avec carte visuelle interactive façon GitUp (pistes pastel et tiroir droit glissant), diff unifié ou côte à côte, CLI et serveur MCP intégré (37 outils) avec mode silencieux et garde-fou de sécurité pour les agents IA.",
+    "en": "Native macOS Git client with a GitUp-style interactive commit map (pastel lanes and slide-over drawer), unified or side-by-side diff, CLI and built-in MCP server (37 tools) with silent background mode and safety guards for AI agents.",
+    "es": "Cliente Git nativo para macOS con mapa visual interactivo estilo GitUp (carriles pastel y panel lateral deslizante), diff unificado o lado a lado, CLI y servidor MCP integrado (37 herramientas) con modo silencioso y salvaguarda de seguridad para agentes de IA.",
+    "it": "Client Git nativo per macOS con mappa visiva interattiva in stile GitUp (corsie pastello e pannello laterale scorrevole), diff unificato o affiancato, CLI e server MCP integrato (37 strumenti) con modalità silenziosa e controllo di sicurezza per gli agenti IA."
+   },
+   "repo": "mGIT"
   },
   {
    "id": "mKVMP4",
@@ -431,6 +444,22 @@
    "repo": "mTORRENT"
   },
   {
+   "id": "mTRIM",
+   "name": "mTRIM",
+   "bundleId": "fr.stephan.mtrim",
+   "category": "creative",
+   "desc": {
+    "fr": "Retire automatiquement les silences, tics de langage et prises ratées sur ton Mac, sans modifier tes originaux. Transcription locale (Apple sur l'appareil ou Whisper local), synchronisation audio multicam, lecture avec saut des coupes et export FCPXML (Final Cut Pro, DaVinci Resolve), Premiere Pro (.xml) ou vidéo directe.",
+    "en": "Automatically strips silences, filler words and bad takes on your Mac without touching your originals. Local transcription (Apple on-device or local Whisper), multicam audio sync, cut-skipping preview and export to FCPXML (Final Cut Pro, DaVinci Resolve), Premiere Pro (.xml) or assembled video.",
+    "es": "Elimina automáticamente silencios, muletillas y tomas fallidas en tu Mac sin tocar los originales. Transcripción local (Apple en el dispositivo o Whisper local), sincronización de audio multicámara, vista previa saltando cortes y exportación a FCPXML (Final Cut Pro, DaVinci Resolve), Premiere Pro (.xml) o vídeo directo.",
+    "it": "Rimuove automaticamente silenzi, intercalari e ciak sbagliati sul tuo Mac senza toccare gli originali. Trascrizione locale (Apple sul dispositivo o Whisper locale), sincronizzazione audio multicam, anteprima con salto dei tagli ed esportazione in FCPXML (Final Cut Pro, DaVinci Resolve), Premiere Pro (.xml) o video diretto."
+   },
+   "cats": [
+    "video"
+   ],
+   "repo": "mTRIM"
+  },
+  {
    "id": "mUGGINFACE",
    "name": "mUGGINFACE",
    "bundleId": "fr.stephan.mugginface",
@@ -442,6 +471,19 @@
     "it": "I migliori modelli IA di Hugging Face, adatti al tuo Mac (chip, memoria), con monitoraggio costante delle novità."
    },
    "repo": "mUGGINFACE"
+  },
+  {
+   "id": "mVECTOR",
+   "name": "mVECTOR",
+   "bundleId": "fr.stephan.mvector",
+   "category": "creative",
+   "desc": {
+    "fr": "Vectorisation locale haute précision en Rust : quatre moteurs (DeepCurve Pro sans interstices, VTracer Spline, Potrace N&B, Trait central CNC), Mode Automatique 6 profils, recadrage, détourage Sauvola/CIELAB/ONNX, Redessin IA HD optionnel, traitement par lot et export SVG, PDF, EPS et DXF.",
+    "en": "High-precision local vectorization in Rust: four engines (gapless DeepCurve Pro, VTracer Spline, Potrace B&W, CNC Centerline), 6-profile Automatic Mode, cropping, Sauvola/CIELAB/ONNX matting, optional AI HD Redraw, batch queue and SVG, PDF, EPS and DXF export.",
+    "es": "Vectorización local de alta precisión en Rust: cuatro motores (DeepCurve Pro sin huecos, VTracer Spline, Potrace B/N, Línea central CNC), Modo Automático de 6 perfiles, recorte, aislamiento Sauvola/CIELAB/ONNX, Redibujo IA HD opcional, lotes y exportación SVG, PDF, EPS y DXF.",
+    "it": "Vettorializzazione locale ad alta precisione in Rust: quattro motori (DeepCurve Pro senza fessure, VTracer Spline, Potrace B/N, Linea centrale CNC), Modalità Automatica a 6 profili, ritaglio, scontorno Sauvola/CIELAB/ONNX, Ridisegno IA HD opzionale, elaborazione in lotto ed esportazione SVG, PDF, EPS e DXF."
+   },
+   "repo": "mVECTOR"
   },
   {
    "id": "qLOOKS",

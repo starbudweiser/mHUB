@@ -1,5 +1,5 @@
 {
- "version": 1796598287,
+ "version": 1796598413,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -169,6 +169,23 @@
     "it": "Memorizza e ripristina la posizione di icone e finestre in base agli schermi collegati."
    },
    "repo": "mDESK"
+  },
+  {
+   "id": "mINFO",
+   "name": "mINFO",
+   "bundleId": "fr.stephan.minfo",
+   "category": "creative",
+   "desc": {
+    "fr": "Inspecteur technique pour vos fichiers vidéo, audio et image : trois vues (Essentiel, Complet, Brut), alertes VFR et HDR, comparaison côte à côte, export en TXT/JSON/Markdown et menu clic droit Finder niveau 1. Moteur libmediainfo embarqué et ImageIO.",
+    "en": "Technical inspector for video, audio, and image files: three views (Essential, Complete, Raw), VFR and HDR alerts, side-by-side comparison, TXT/JSON/Markdown export, and top-level Finder right-click menu. Bundled libmediainfo and ImageIO.",
+    "es": "Inspector técnico para archivos de vídeo, audio e imagen: tres vistas (Esencial, Completo, Bruto), avisos VFR y HDR, comparación lado a lado, exportación a TXT/JSON/Markdown y menú clic derecho de nivel 1 en Finder. Motor libmediainfo integrado e ImageIO.",
+    "it": "Ispettore tecnico per file video, audio e immagine: tre viste (Essenziale, Completo, Grezzo), avvisi VFR e HDR, confronto fianco a fianco, esportazione TXT/JSON/Markdown e menu clic destro di livello 1 nel Finder. Motore libmediainfo integrato e ImageIO."
+   },
+   "cats": [
+    "video",
+    "creative"
+   ],
+   "repo": "mINFO"
   },
   {
    "id": "mGIT",
@@ -615,17 +632,18 @@
    "name": "mRING",
    "bundleId": "fr.stephan.mring",
    "desc": {
-    "fr": "Convertisseur radial au clic droit dans le Finder : détecte images, RAW (vers DNG), vidéos et sons, et laisse le menu macOS classique sur tout autre fichier.",
-    "en": "Radial file converter on Finder right-click: detects images, RAW (to DNG), videos and audio, and leaves the standard macOS menu on every other file.",
-    "es": "Conversor radial con clic derecho en el Finder: detecta imágenes, RAW (a DNG), vídeos y audio, y deja el menú clásico de macOS en cualquier otro archivo.",
-    "it": "Convertitore radiale con clic destro nel Finder: riconosce immagini, RAW (in DNG), video e audio, e lascia il menu classico di macOS su ogni altro file."
+    "fr": "Convertisseur radial au clic droit dans le Finder : images, RAW vers DNG, détourage HD local, vidéos, sons et séquences EXR/DPX, sans toucher aux originaux.",
+    "en": "Radial file converter on Finder right-click: images, RAW to DNG, local HD cutout, videos, audio and EXR/DPX sequences, leaving originals untouched.",
+    "es": "Conversor radial con clic derecho en el Finder: imágenes, RAW a DNG, recorte HD local, vídeos, audio y secuencias EXR/DPX, sin tocar los originales.",
+    "it": "Convertitore radiale con clic destro nel Finder: immagini, RAW in DNG, scontorno HD locale, video, audio e sequenze EXR/DPX, senza toccare gli originali."
    },
    "repo": "mRING",
    "auto": true,
    "cats": [
-    "comms"
+    "files",
+    "creative"
    ],
-   "category": "comms"
+   "category": "files"
   },
   {
    "id": "mSLICE",
@@ -675,23 +693,6 @@
    "auto": true,
    "cats": [
     "games"
-   ],
-   "category": "creative"
-  },
-  {
-   "id": "mTRIM",
-   "name": "mTRIM",
-   "bundleId": "fr.stephan.mtrim",
-   "desc": {
-    "fr": "Native macOS app to automatically remove silences, filler words and bad takes locally and export timelines for Final Cut Pro, DaVinci Resolve and Premiere Pro. Part of the DESKTOP MAC TOOLKIT.",
-    "en": "Native macOS app to automatically remove silences, filler words and bad takes locally and export timelines for Final Cut Pro, DaVinci Resolve and Premiere Pro. Part of the DESKTOP MAC TOOLKIT.",
-    "es": "Native macOS app to automatically remove silences, filler words and bad takes locally and export timelines for Final Cut Pro, DaVinci Resolve and Premiere Pro. Part of the DESKTOP MAC TOOLKIT.",
-    "it": "Native macOS app to automatically remove silences, filler words and bad takes locally and export timelines for Final Cut Pro, DaVinci Resolve and Premiere Pro. Part of the DESKTOP MAC TOOLKIT."
-   },
-   "repo": "mTRIM",
-   "auto": true,
-   "cats": [
-    "creative"
    ],
    "category": "creative"
   }

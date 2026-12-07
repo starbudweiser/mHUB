@@ -1,5 +1,5 @@
 {
- "version": 1796598413,
+ "version": 1796638157,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -9,10 +9,10 @@
    "bundleId": "fr.stephan.mreview",
    "category": "creative",
    "desc": {
-    "fr": "Review universelle avec un client : photos, vidéos et documents, annotations en direct, chiffré de bout en bout. Ex-mFRAMES.",
-    "en": "Universal review with a client: photos, videos and documents, live annotations, end-to-end encrypted. Formerly mFRAMES.",
-    "es": "Revisión universal con un cliente: fotos, vídeos y documentos, anotaciones en directo, cifrado de extremo a extremo. Antes mFRAMES.",
-    "it": "Revisione universale con un cliente: foto, video e documenti, annotazioni in diretta, cifratura end-to-end. Prima mFRAMES."
+    "fr": "Review universelle avec un client : photos, vidéos, audio et documents, annotations en direct, chiffré de bout en bout. Ex-mFRAMES.",
+    "en": "Universal review with a client: photos, videos, audio and documents, live annotations, end-to-end encrypted. Formerly mFRAMES.",
+    "es": "Revisión universal con un cliente: fotos, vídeos, audio y documentos, anotaciones en directo, cifrado de extremo a extremo. Antes mFRAMES.",
+    "it": "Revisione universale con un cliente: foto, video, audio e documenti, annotazioni in diretta, cifratura end-to-end. Prima mFRAMES."
    },
    "cats": [
     "video"

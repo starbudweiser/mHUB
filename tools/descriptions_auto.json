@@ -46,5 +46,11 @@
   "en": "Radial file converter on Finder right-click: images, RAW to DNG, local HD cutout, videos, audio and EXR/DPX sequences, leaving originals untouched.",
   "es": "Conversor radial con clic derecho en el Finder: imágenes, RAW a DNG, recorte HD local, vídeos, audio y secuencias EXR/DPX, sin tocar los originales.",
   "it": "Convertitore radiale con clic destro nel Finder: immagini, RAW in DNG, scontorno HD locale, video, audio e sequenze EXR/DPX, senza toccare gli originali."
+ },
+ "mTOKENS": {
+  "fr": "Tes quotas et crédits d'IA dans la barre de menus : fenêtres de Claude Code, ElevenLabs, Google IA, HeyGen et d'autres, avec alertes de rythme et de solde bas.",
+  "en": "Your AI quotas and credits in the menu bar: Claude Code windows, ElevenLabs, Google AI, HeyGen and more, with pace and low balance alerts.",
+  "es": "Tus cuotas y créditos de IA en la barra de menús: ventanas de Claude Code, ElevenLabs, Google IA, HeyGen y más, con avisos de ritmo y de saldo bajo.",
+  "it": "Le tue quote e i tuoi crediti IA nella barra dei menu: finestre di Claude Code, ElevenLabs, Google IA, HeyGen e altri, con avvisi di ritmo e di saldo basso."
  }
 }

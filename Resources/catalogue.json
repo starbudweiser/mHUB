@@ -1,5 +1,5 @@
 {
- "version": 1796638157,
+ "version": 1796659002,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -640,8 +640,7 @@
    "repo": "mRING",
    "auto": true,
    "cats": [
-    "files",
-    "creative"
+    "files"
    ],
    "category": "files"
   },
@@ -695,6 +694,23 @@
     "games"
    ],
    "category": "creative"
+  },
+  {
+   "id": "mTOKENS",
+   "name": "mTOKENS",
+   "bundleId": "com.starbudweiser.mTOKENS",
+   "desc": {
+    "fr": "Tes quotas et crédits d'IA dans la barre de menus : fenêtres de Claude Code, ElevenLabs, Google IA, HeyGen et d'autres, avec alertes de rythme et de solde bas.",
+    "en": "Your AI quotas and credits in the menu bar: Claude Code windows, ElevenLabs, Google AI, HeyGen and more, with pace and low balance alerts.",
+    "es": "Tus cuotas y créditos de IA en la barra de menús: ventanas de Claude Code, ElevenLabs, Google IA, HeyGen y más, con avisos de ritmo y de saldo bajo.",
+    "it": "Le tue quote e i tuoi crediti IA nella barra dei menu: finestre di Claude Code, ElevenLabs, Google IA, HeyGen e altri, con avvisi di ritmo e di saldo basso."
+   },
+   "repo": "mTOKENS",
+   "auto": true,
+   "cats": [
+    "ai"
+   ],
+   "category": "ai"
   }
  ]
 }

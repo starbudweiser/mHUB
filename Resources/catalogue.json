@@ -1,5 +1,5 @@
 {
- "version": 1796659002,
+ "version": 1796935925,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -621,6 +621,23 @@
     "it": "Trova libri, fumetti e audiolibri gratuiti e legali (Gutenberg, Wikisource, Internet Archive, LibriVox…) e inviali al tuo lettore Kobo (USB) o a Google Drive, con il negozio Kobo integrato."
    },
    "repo": "mKOBO",
+   "auto": true,
+   "cats": [
+    "files"
+   ],
+   "category": "files"
+  },
+  {
+   "id": "mMTP",
+   "name": "mMTP",
+   "bundleId": "fr.stephan.mmtp",
+   "desc": {
+    "fr": "Mount your Android devices and MTP tablets directly in macOS Finder without kext or macFUSE.",
+    "en": "Mount your Android devices and MTP tablets directly in macOS Finder without kext or macFUSE.",
+    "es": "Mount your Android devices and MTP tablets directly in macOS Finder without kext or macFUSE.",
+    "it": "Mount your Android devices and MTP tablets directly in macOS Finder without kext or macFUSE."
+   },
+   "repo": "mMTP",
    "auto": true,
    "cats": [
     "files"

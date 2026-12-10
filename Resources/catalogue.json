@@ -1,5 +1,5 @@
 {
- "version": 1796659002,
+ "version": 1796926935,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -241,6 +241,19 @@
     "it": "Regola i tuoi mouse su macOS: direzione della rotella e distanza per scatto, velocità e accelerazione del puntatore, azioni dei pulsanti. Il rilevamento registra cosa invia ogni pulsante, così puoi riassegnarlo. I trackpad restano come sono. L'app può avviarsi con la sessione e bloccare Logi Options+ in modo reversibile."
    },
    "repo": "mMOUSE"
+  },
+  {
+   "id": "mMTP",
+   "name": "mMTP",
+   "bundleId": "fr.stephan.mmtp",
+   "category": "files",
+   "desc": {
+    "fr": "Monte le stockage de tes tablettes et téléphones Android (Huion X50 / Note E, smartphones MTP) directement comme des volumes natifs dans le Finder macOS, sans kext, sans macFUSE et sans débogage USB. Détection USB automatique et pont MTP ↔ WebDAV local sur 127.0.0.1.",
+    "en": "Mounts the storage of your Android tablets and phones (Huion X50 / Note E, MTP smartphones) directly as native macOS Finder volumes, with no kext, no macFUSE and no USB debugging. Automatic USB detection and local MTP ↔ WebDAV bridge on 127.0.0.1.",
+    "es": "Monta el almacenamiento de tus tabletas y teléfonos Android (Huion X50 / Note E, teléfonos MTP) directamente como volúmenes nativos en el Finder de macOS, sin kext, sin macFUSE y sin depuración USB. Detección USB automática y puente local MTP ↔ WebDAV en 127.0.0.1.",
+    "it": "Monta la memoria dei tuoi tablet e telefoni Android (Huion X50 / Note E, smartphone MTP) direttamente come volumi nativi nel Finder di macOS, senza kext, senza macFUSE e senza debug USB. Rilevamento USB automatico e ponte locale MTP ↔ WebDAV su 127.0.0.1."
+   },
+   "repo": "mMTP"
   },
   {
    "id": "mPARLE",

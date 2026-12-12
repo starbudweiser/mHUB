@@ -1,5 +1,5 @@
 {
- "version": 1797035244,
+ "version": 1797095959,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -169,6 +169,23 @@
     "it": "Memorizza e ripristina la posizione di icone e finestre in base agli schermi collegati."
    },
    "repo": "mDESK"
+  },
+  {
+   "id": "mDOSBOX",
+   "name": "mDOSBOX",
+   "bundleId": "fr.stephan.mdosbox",
+   "category": "virt",
+   "desc": {
+    "fr": "Interface macOS pour organiser, configurer et lancer vos jeux MS-DOS avec DOSBox Staging embarqué (Apple Silicon et Intel). Config Auto intégrée avec base de profils, shaders CRT adaptatifs, Roland MT-32, FluidSynth, CoreAudio, éditeur .conf isolé, journal en direct, captures et instantanés de sauvegardes.",
+    "en": "macOS interface to organize, configure and launch MS-DOS games with bundled DOSBox Staging (Apple Silicon and Intel). Built-in Auto Config with game profile database, adaptive CRT shaders, Roland MT-32, FluidSynth, CoreAudio, isolated .conf editor, live log, captures and save snapshots.",
+    "es": "Interfaz macOS para organizar, configurar y lanzar juegos MS-DOS con DOSBox Staging integrado (Apple Silicon e Intel). Config Auto con base de perfiles, shaders CRT adaptativos, Roland MT-32, FluidSynth, CoreAudio, editor .conf aislado, registro en directo, capturas e instantáneas de partidas.",
+    "it": "Interfaccia macOS per organizzare, configurare e avviare giochi MS-DOS con DOSBox Staging integrato (Apple Silicon e Intel). Config Auto con database di profili, shader CRT adattivi, Roland MT-32, FluidSynth, CoreAudio, editor .conf isolato, registro in tempo reale, catture e istantanee dei salvataggi."
+   },
+   "cats": [
+    "games",
+    "virt"
+   ],
+   "repo": "mDOSBOX"
   },
   {
    "id": "mINFO",

@@ -1,5 +1,5 @@
 {
- "version": 1797035244,
+ "version": 1797108203,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -588,6 +588,24 @@
     "games",
     "video"
    ]
+  },
+  {
+   "id": "mDOSBOX",
+   "name": "mDOSBOX",
+   "bundleId": "fr.stephan.mdosbox",
+   "desc": {
+    "fr": "macOS interface to organize, configure and launch DOS games with DOSBox Staging",
+    "en": "macOS interface to organize, configure and launch DOS games with DOSBox Staging",
+    "es": "macOS interface to organize, configure and launch DOS games with DOSBox Staging",
+    "it": "macOS interface to organize, configure and launch DOS games with DOSBox Staging"
+   },
+   "repo": "mDOSBOX",
+   "auto": true,
+   "cats": [
+    "games",
+    "virt"
+   ],
+   "category": "virt"
   },
   {
    "id": "mDOWN",

@@ -1,5 +1,5 @@
 {
- "version": 1797248429,
+ "version": 1797248820,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -186,6 +186,19 @@
     "virt"
    ],
    "repo": "mDOSBOX"
+  },
+  {
+   "id": "mDROiD",
+   "name": "mDROÏD",
+   "bundleId": "fr.stephan.mdroid",
+   "category": "virt",
+   "desc": {
+    "fr": "Sous-système Android ARM64 sur Apple Silicon pour exécuter et tester vos applications Android dans des fenêtres macOS dédiées, sans Google Play Services. Machine virtuelle QEMU (Hypervisor.framework), détection des émulateurs AVD et appareils USB ou Wi-Fi via ADB, fenêtres scrcpy en portrait ou paysage, installation d'APK par glisser-déposer avec surveillance automatique des builds, console Logcat en direct et lanceurs natifs dans le Dock.",
+    "en": "ARM64 Android subsystem on Apple Silicon to run and test Android apps in dedicated macOS windows, without Google Play Services. QEMU virtual machine (Hypervisor.framework), automatic detection of AVD emulators and USB or Wi-Fi devices over ADB, portrait or landscape scrcpy windows, drag-and-drop APK install with automatic rebuild watching, live Logcat console and native Dock launchers.",
+    "es": "Subsistema Android ARM64 en Apple Silicon para ejecutar y probar aplicaciones Android en ventanas dedicadas de macOS, sin Google Play Services. Máquina virtual QEMU (Hypervisor.framework), detección de emuladores AVD y dispositivos USB o Wi-Fi por ADB, ventanas scrcpy en vertical u horizontal, instalación de APK arrastrando y soltando con vigilancia automática de compilaciones, consola Logcat en directo y lanzadores nativos en el Dock.",
+    "it": "Sottosistema Android ARM64 su Apple Silicon per eseguire e testare applicazioni Android in finestre macOS dedicate, senza Google Play Services. Macchina virtuale QEMU (Hypervisor.framework), rilevamento di emulatori AVD e dispositivi USB o Wi-Fi via ADB, finestre scrcpy in verticale o orizzontale, installazione APK con trascinamento e controllo automatico delle build, console Logcat in diretta e lanciatori nativi nel Dock."
+   },
+   "repo": "mDROiD"
   },
   {
    "id": "mINFO",

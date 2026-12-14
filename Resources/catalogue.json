@@ -1,5 +1,5 @@
 {
- "version": 1797095959,
+ "version": 1797248315,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -203,6 +203,19 @@
     "creative"
    ],
    "repo": "mINFO"
+  },
+  {
+   "id": "mISO",
+   "name": "mISO",
+   "bundleId": "fr.stephan.miso",
+   "category": "files",
+   "desc": {
+    "fr": "Crée, monte, convertit, extrait et inspecte vos images disque sur macOS : ISO, DMG (compressés et chiffrés AES-256), IMG, CDR, TOAST, SPARSE, CUE/BIN avec extraction des pistes audio WAV, MDF/MDS, NRG, CCD, ISZ, ECM, ainsi que VHD, VMDK, QCOW2, VDI et CHD. Menu contextuel Finder de 1er niveau (FinderSync), service système et icône de barre de menus.",
+    "en": "Create, mount, convert, extract and inspect disk images on macOS: ISO, DMG (compressed and AES-256 encrypted), IMG, CDR, TOAST, SPARSE, CUE/BIN with WAV audio track extraction, MDF/MDS, NRG, CCD, ISZ, ECM, plus VHD, VMDK, QCOW2, VDI and CHD. Top-level Finder right-click menu (FinderSync), System Service and menu bar quick eject.",
+    "es": "Crea, monta, convierte, extrae e inspecciona imágenes de disco en macOS: ISO, DMG (comprimidos y cifrados AES-256), IMG, CDR, TOAST, SPARSE, CUE/BIN con extracción de pistas de audio WAV, MDF/MDS, NRG, CCD, ISZ, ECM, además de VHD, VMDK, QCOW2, VDI y CHD. Menú contextual de primer nivel en el Finder (FinderSync), servicio del sistema e icono en la barra de menús.",
+    "it": "Crea, monta, converti, estrai e ispeziona immagini disco su macOS: ISO, DMG (compressi e cifrati AES-256), IMG, CDR, TOAST, SPARSE, CUE/BIN con estrazione delle tracce audio WAV, MDF/MDS, NRG, CCD, ISZ, ECM, oltre a VHD, VMDK, QCOW2, VDI e CHD. Menu contestuale del Finder di primo livello (FinderSync), servizio di sistema e icona nella barra dei menu."
+   },
+   "repo": "mISO"
   },
   {
    "id": "mGIT",

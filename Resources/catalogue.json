@@ -1,5 +1,5 @@
 {
- "version": 1797368963,
+ "version": 1797375774,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -343,10 +343,10 @@
    "bundleId": "fr.stephan.mpixels",
    "category": "creative",
    "desc": {
-    "fr": "Atelier modulaire de création d'assets graphiques sur Apple Silicon : six plugins inclus (Pixel Art 90–2000, Ligne claire, Vecteur plat SVG, Isométrique 2.5D, Peinture matte 90s, Comics US moderne), génération Master HD avec filtres temps réel, fond transparent ou fond vert, audit du Mac, modes Local / Cloud / Agent, CLI et serveur MCP intégré.",
-    "en": "Modular graphic asset studio for Apple Silicon: six built-in plugins (90s–2000s Pixel Art, Ligne claire, Flat Vector SVG, 2.5D Isometric, 90s Matte Painting, Modern US Comics), Master HD generation with real-time filters, native PNG transparency or green screen, Mac audit, Local / Cloud / Agent engines, CLI and built-in MCP server.",
-    "es": "Estudio modular de creación de assets gráficos para Apple Silicon: seis plugins incluidos (Pixel Art 90–2000, Línea clara, Vector plano SVG, Isométrico 2.5D, Pintura mate 90s, Cómics US moderno), generación Master HD con filtros en tiempo real, fondo transparente o verde, auditoría del Mac, modos Local / Nube / Agente, CLI y servidor MCP integrado.",
-    "it": "Studio modulare di creazione di asset grafici per Apple Silicon: sei plugin inclusi (Pixel Art 90–2000, Linea chiara, Vettoriale piatto SVG, Isometrico 2.5D, Pittura matte 90s, Fumetti US moderno), generazione Master HD con filtri in tempo reale, sfondo trasparente o verde, audit del Mac, modalità Locale / Cloud / Agente, CLI e server MCP integrato."
+    "fr": "Atelier modulaire de création d'assets graphiques sur Apple Silicon : sept plugins inclus (Pixel Art 90–2000, Fiche Personnage cinéma/vidéo/JV en mode Rapide ou Production 5 vues avec PDF et déclinaisons de style, Ligne claire, Vecteur plat SVG, Isométrique 2.5D, Peinture matte 90s, Comics US moderne), génération Master HD avec filtres temps réel, fond transparent ou fond vert, audit du Mac, modes Local / Cloud / Agent, CLI et serveur MCP intégré.",
+    "en": "Modular graphic asset studio for Apple Silicon: seven built-in plugins (90s–2000s Pixel Art, film/video/game Character Sheet in Fast or Production 5-view mode with PDF export and cross-plugin style variations, Ligne claire, Flat Vector SVG, 2.5D Isometric, 90s Matte Painting, Modern US Comics), Master HD generation with real-time filters, native PNG transparency or green screen, Mac audit, Local / Cloud / Agent engines, CLI and built-in MCP server.",
+    "es": "Estudio modular de creación de assets gráficos para Apple Silicon: siete plugins incluidos (Pixel Art 90–2000, Ficha de Personaje para cine/vídeo/videojuegos en modo Rápido o Producción 5 vistas con PDF y variaciones de estilo, Línea clara, Vector plano SVG, Isométrico 2.5D, Pintura mate 90s, Cómics US moderno), generación Master HD con filtros en tiempo real, fondo transparente o verde, auditoría del Mac, modos Local / Nube / Agente, CLI y servidor MCP integrado.",
+    "it": "Studio modulare di creazione di asset grafici per Apple Silicon: sette plugin inclusi (Pixel Art 90–2000, Scheda Personaggio per cinema/video/videogiochi in modalità Rapida o Produzione 5 viste con PDF e declinazioni di stile, Linea chiara, Vettoriale piatto SVG, Isometrico 2.5D, Pittura matte 90s, Fumetti US moderno), generazione Master HD con filtri in tempo reale, sfondo trasparente o verde, audit del Mac, modalità Locale / Cloud / Agente, CLI e server MCP integrato."
    },
    "cats": [
     "creative",

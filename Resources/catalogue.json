@@ -1,5 +1,5 @@
 {
- "version": 1797382832,
+ "version": 1798028268,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -784,6 +784,23 @@
     "ai"
    ],
    "category": "ai"
+  },
+  {
+   "id": "sHADEX",
+   "name": "sHADEX",
+   "bundleId": "fr.stephan.shadex",
+   "desc": {
+    "fr": "Try, tune and reuse interface effects on macOS, with your own AI agent",
+    "en": "Try, tune and reuse interface effects on macOS, with your own AI agent",
+    "es": "Try, tune and reuse interface effects on macOS, with your own AI agent",
+    "it": "Try, tune and reuse interface effects on macOS, with your own AI agent"
+   },
+   "repo": "sHADEX",
+   "auto": true,
+   "cats": [
+    "creative"
+   ],
+   "category": "creative"
   }
  ]
 }

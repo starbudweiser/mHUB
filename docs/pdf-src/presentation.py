@@ -8,15 +8,15 @@ d.toc()
 
 # 1 -------------------------------------------------------------------------------------------------------------------------------
 d.opener("1", ("Pourquoi un hub", "Why a hub"),
-         ("Le kit compte 42 applis. mHUB les range au même endroit et les tient à jour.",
-          "The toolkit has 42 apps. mHUB keeps them in one place and up to date."),
+         ("Le kit compte des dizaines d'applis. mHUB les range au même endroit et les tient à jour.",
+          "The toolkit has dozens of apps. mHUB keeps them in one place and up to date."),
          "why.jpg", ("Présentation", "Overview"))
 
 d.add(title(("Présentation", "Overview"), ("Quatre raisons de l'utiliser", "Four reasons to use it")) +
       cards([("Une icône pour tout", "Une icône jaune dans la barre des menus ouvre toutes les applis installées, chacune avec son sous-menu : ouvrir, réglages, icône de barre des menus.",
               "One icon for everything", "A yellow icon in the menu bar opens every installed app, each with its own submenu: open, settings, menu bar icon."),
-             ("Le kit au même endroit", "42 applis décrites en une phrase, rangées en huit catégories, avec recherche et tri. L'installation se fait en un clic, sans passer par GitHub.",
-              "The whole toolkit in one place", "42 apps, each described in one sentence, sorted into eight categories, with search and sorting. Installing takes one click, with no trip to GitHub."),
+             ("Le kit au même endroit", "Les applis du kit, décrites en une phrase, rangées en huit catégories, avec recherche et tri. L'installation se fait en un clic, sans passer par GitHub.",
+              "The whole toolkit in one place", "The toolkit apps, each described in one sentence, sorted into eight categories, with search and sorting. Installing takes one click, with no trip to GitHub."),
              ("Mises à jour centralisées", "Une vérification par jour, installation automatique en option. Une appli ouverte n'est jamais remplacée sans votre accord.",
               "Centralized updates", "One check per day, optional automatic install. An open app is never replaced without your go-ahead."),
              ("Intégré à macOS", "Les applis vont dans le dossier choisi dans les réglages, leur signature Developer ID est vérifiée, mHUB peut s'ouvrir à la session et parle français, anglais, espagnol et italien.",
@@ -35,8 +35,8 @@ d.opener("2", ("Comment ça marche", "How it works"),
          "how.jpg", ("Fonctionnement", "How it works"), right=True)
 
 d.add(title(("Fonctionnement", "How it works"), ("Quatre étapes", "Four steps")) +
-      steps([("<b>Un catalogue.</b> 42 applis avec description, catégorie et dépôt. mHUB le lit sur GitHub et garde une copie embarquée en secours, si bien que les nouvelles applis arrivent sans nouvelle version de mHUB.",
-              "<b>A catalog.</b> 42 apps with description, category and repository. mHUB reads it from GitHub and keeps a bundled copy as a fallback, so new apps arrive without a new version of mHUB."),
+      steps([("<b>Un catalogue.</b> Les applis du kit avec description, catégorie et dépôt. mHUB le lit sur GitHub et garde une copie embarquée en secours, si bien que les nouvelles applis arrivent sans nouvelle version de mHUB.",
+              "<b>A catalog.</b> The toolkit apps with description, category and repository. mHUB reads it from GitHub and keeps a bundled copy as a fallback, so new apps arrive without a new version of mHUB."),
              ("<b>Installer.</b> Télécharge la dernière release publique, vérifie la signature Developer ID (même équipe, bon identifiant), indique si l'appli est notarisée, puis l'installe.",
               "<b>Install.</b> Downloads the latest public release, checks the Developer ID signature (same team, right identifier), reports whether the app is notarized, then installs it."),
              ("<b>Mettre à jour.</b> Compare les versions chaque jour. Si l'appli est ouverte, « Quitter et mettre à jour » l'arrête, installe la nouvelle version et la relance.",

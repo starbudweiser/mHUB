@@ -1,5 +1,5 @@
 {
- "version": 1798028268,
+ "version": 1798063914,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -632,6 +632,45 @@
    "repo": "wCLAUDE"
   },
   {
+   "id": "MAiLS",
+   "name": "MAiLS",
+   "bundleId": "fr.stephan.mails",
+   "category": "comms",
+   "desc": {
+    "fr": "Client de messagerie pour iCloud, Gmail et IMAP, avec signalement des messages suspects d'hameçonnage. macOS 15 ou plus récent.",
+    "en": "Mail client for iCloud, Gmail and IMAP, which flags likely phishing. macOS 15 or later.",
+    "es": "Cliente de correo para iCloud, Gmail e IMAP que señala los posibles mensajes de phishing. macOS 15 o posterior.",
+    "it": "Client di posta per iCloud, Gmail e IMAP che segnala i probabili messaggi di phishing. macOS 15 o successivo."
+   },
+   "repo": "MAiLS"
+  },
+  {
+   "id": "mSYNCH",
+   "name": "mSYNCH",
+   "bundleId": "fr.stephan.msynch",
+   "category": "files",
+   "desc": {
+    "fr": "Synchronise des dossiers entre le Mac et une tablette Android, en direct, sans serveur cloud.",
+    "en": "Syncs folders between your Mac and an Android tablet directly, with no cloud server.",
+    "es": "Sincroniza carpetas entre el Mac y una tableta Android de forma directa, sin servidor en la nube.",
+    "it": "Sincronizza cartelle tra il Mac e un tablet Android in modo diretto, senza server cloud."
+   },
+   "repo": "mSYNCH"
+  },
+  {
+   "id": "mSCUMM",
+   "name": "mSCUMM",
+   "bundleId": "fr.stephan.mscumm",
+   "category": "games",
+   "desc": {
+    "fr": "Lance tes jeux d'aventure avec ScummVM : détection des jeux, réglages par titre et reprise d'une sauvegarde.",
+    "en": "Plays your adventure games with ScummVM: game detection, per-title settings and resume from a save.",
+    "es": "Inicia tus juegos de aventura con ScummVM: detección de juegos, ajustes por título y reanudación desde una partida guardada.",
+    "it": "Avvia i tuoi giochi d'avventura con ScummVM: rilevamento dei giochi, impostazioni per titolo e ripresa da un salvataggio."
+   },
+   "repo": "mSCUMM"
+  },
+  {
    "id": "mCASTING",
    "name": "mCASTING",
    "bundleId": "fr.stephan.mcasting",
@@ -790,10 +829,10 @@
    "name": "sHADEX",
    "bundleId": "fr.stephan.shadex",
    "desc": {
-    "fr": "Try, tune and reuse interface effects on macOS, with your own AI agent",
-    "en": "Try, tune and reuse interface effects on macOS, with your own AI agent",
-    "es": "Try, tune and reuse interface effects on macOS, with your own AI agent",
-    "it": "Try, tune and reuse interface effects on macOS, with your own AI agent"
+    "fr": "Essaie, règle et réutilise des effets d'interface sur macOS, avec ton propre agent IA.",
+    "en": "Try, tune and reuse interface effects on macOS, with your own AI agent.",
+    "es": "Prueba, ajusta y reutiliza efectos de interfaz en macOS con tu propio agente de IA.",
+    "it": "Prova, regola e riusa effetti d'interfaccia su macOS con il tuo agente di IA."
    },
    "repo": "sHADEX",
    "auto": true,

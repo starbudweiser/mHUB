@@ -52,5 +52,11 @@
   "en": "Your AI quotas and credits in the menu bar: Claude Code windows, ElevenLabs, Google AI, HeyGen and more, with pace and low balance alerts.",
   "es": "Tus cuotas y créditos de IA en la barra de menús: ventanas de Claude Code, ElevenLabs, Google IA, HeyGen y más, con avisos de ritmo y de saldo bajo.",
   "it": "Le tue quote e i tuoi crediti IA nella barra dei menu: finestre di Claude Code, ElevenLabs, Google IA, HeyGen e altri, con avvisi di ritmo e di saldo basso."
+ },
+ "sHADEX": {
+  "fr": "Essaie, règle et réutilise des effets d'interface sur macOS, avec ton propre agent IA.",
+  "en": "Try, tune and reuse interface effects on macOS, with your own AI agent.",
+  "es": "Prueba, ajusta y reutiliza efectos de interfaz en macOS con tu propio agente de IA.",
+  "it": "Prova, regola e riusa effetti d'interfaccia su macOS con il tuo agente di IA."
  }
 }

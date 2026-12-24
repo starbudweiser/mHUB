@@ -1,5 +1,5 @@
 {
- "version": 1798064012,
+ "version": 1798128467,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -199,6 +199,19 @@
     "it": "Sottosistema Android ARM64 su Apple Silicon per eseguire e testare applicazioni Android in finestre macOS dedicate, senza Google Play Services. Macchina virtuale QEMU (Hypervisor.framework), rilevamento di emulatori AVD e dispositivi USB o Wi-Fi via ADB, finestre scrcpy in verticale o orizzontale, installazione APK con trascinamento e controllo automatico delle build, console Logcat in diretta e lanciatori nativi nel Dock."
    },
    "repo": "mDROiD"
+  },
+  {
+   "id": "mHAZE",
+   "name": "mHAZE",
+   "bundleId": "fr.stephan.mhaze",
+   "category": "system",
+   "desc": {
+    "fr": "Pose un voile derrière la fenêtre active et le déplace quand tu changes de fenêtre. Intensité, flou, fondu et couleur réglables, plusieurs écrans, un voile propre au mode sombre et une pause automatique avec les applis de ton choix. Aucune autorisation nécessaire.",
+    "en": "Puts a veil behind the active window and moves it when you switch windows. Adjustable intensity, blur, fade and color, support for several displays, a separate dark mode veil and automatic pause with the apps you choose. No permission required.",
+    "es": "Coloca un velo detrás de la ventana activa y lo mueve cuando cambias de ventana. Intensidad, desenfoque, fundido y color ajustables, varias pantallas, un velo propio para el modo oscuro y pausa automática con las apps que elijas. No requiere permisos.",
+    "it": "Mette un velo dietro la finestra attiva e lo sposta quando cambi finestra. Intensità, sfocatura, dissolvenza e colore regolabili, più schermi, un velo dedicato al modo scuro e pausa automatica con le app che scegli. Nessuna autorizzazione necessaria."
+   },
+   "repo": "mHAZE"
   },
   {
    "id": "mINFO",

@@ -1,5 +1,5 @@
 {
- "version": 1798128467,
+ "version": 1798128693,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -199,6 +199,19 @@
     "it": "Sottosistema Android ARM64 su Apple Silicon per eseguire e testare applicazioni Android in finestre macOS dedicate, senza Google Play Services. Macchina virtuale QEMU (Hypervisor.framework), rilevamento di emulatori AVD e dispositivi USB o Wi-Fi via ADB, finestre scrcpy in verticale o orizzontale, installazione APK con trascinamento e controllo automatico delle build, console Logcat in diretta e lanciatori nativi nel Dock."
    },
    "repo": "mDROiD"
+  },
+  {
+   "id": "mCONTACTS",
+   "name": "mCONTACTS",
+   "bundleId": "fr.stephan.mcontacts",
+   "category": "comms",
+   "desc": {
+    "fr": "Cherche, appelle, écris ou ajoute quelqu'un depuis un seul champ, dans la fenêtre ou la barre de menus. L'appli travaille sur les fiches de l'app Contacts, avec listes intelligentes et rappels d'anniversaires. Le nettoyage réunit groupes et fiches en double après une sauvegarde complète, et tu peux l'annuler.",
+    "en": "Find, call, write to or add someone from one field, in the window or the menu bar. The app works on the contacts in the Contacts app, with smart lists and birthday reminders. Cleanup merges duplicate groups and contacts after a full backup, and you can undo it.",
+    "es": "Busca, llama, escribe o añade a alguien desde un solo campo, en la ventana o en la barra de menús. La app trabaja con las fichas de Contactos, con listas inteligentes y avisos de cumpleaños. La limpieza reúne grupos y fichas duplicados tras una copia de seguridad completa, y puedes deshacerla.",
+    "it": "Cerca, chiama, scrivi o aggiungi qualcuno da un solo campo, nella finestra o nella barra dei menu. L'app lavora sulle schede di Contatti, con elenchi smart e promemoria dei compleanni. La pulizia unisce gruppi e schede doppi dopo un backup completo, e puoi annullarla."
+   },
+   "repo": "mCONTACTS"
   },
   {
    "id": "mHAZE",

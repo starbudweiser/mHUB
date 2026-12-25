@@ -2,7 +2,7 @@
 from socle_pdf import *
 
 d = Doc("guide", ("Guide d'utilisation", "User Guide"), "cover-interface.jpg")
-d.version, d.date = "1.3.6", ["24 décembre 2026", "December 24, 2026"]
+d.version, d.date = "1.3.6", ["25 décembre 2026", "December 25, 2026"]
 d.cover(("Installer mHUB, puis installer, mettre à jour, ouvrir et régler les applis du kit.",
          "Set up mHUB, then install, update, open and configure the toolkit apps."))
 d.toc()

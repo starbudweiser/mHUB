@@ -55,7 +55,7 @@ d.opener("3", ("En bref", "At a glance"),
 
 d.add(title(("En bref", "At a glance"), ("Fiche technique et limites", "Facts and limits")) +
       table((["Sujet", "Détail"], ["Topic", "Detail"]),
-            [(["Version", "1.3.5 · licence MIT"], ["Version", "1.3.5 · MIT license"]),
+            [(["Version", "1.3.6 · licence MIT"], ["Version", "1.3.6 · MIT license"]),
              (["Système", "macOS 15 ou plus · Apple Silicon"], ["System", "macOS 15 or later · Apple Silicon"]),
              (["Langues", "français, anglais, espagnol, italien (selon le système)"], ["Languages", "French, English, Spanish, Italian (follows the system)"]),
              (["Présence", "barre des menus (par défaut), Dock ou les deux"], ["Presence", "menu bar (default), Dock or both"]),
@@ -74,5 +74,5 @@ d.add(title(("Licence et soutien", "License and support"), ("Libre et gratuit", 
            ["mHUB is published under the <b>MIT license</b>, as is and without warranty. The code is at <b>github.com/starbudweiser/mHUB</b>."], tags=True) +
       note(("<b>♥ Soutenir le projet</b> : facultatif, aucune fonction bloquée. Lien en bas de la fenêtre « À propos » : github.com/sponsors/starbudweiser.",
             "<b>♥ Support the project</b>: optional, no feature locked. Link at the bottom of the “About” window: github.com/sponsors/starbudweiser.")) +
-      stats([("42", ("applis au catalogue", "apps in the catalog")), ("8", ("catégories", "categories")), ("4", ("langues", "languages")), ("1.3.5", ("version décrite ici", "version described here"))]),
+      stats([("62", ("applis au catalogue", "apps in the catalog")), ("8", ("catégories", "categories")), ("4", ("langues", "languages")), ("1.3.6", ("version décrite ici", "version described here"))]),
       ("Licence", "License"))

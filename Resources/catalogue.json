@@ -1,5 +1,5 @@
 {
- "version": 1798208757,
+ "version": 1798286624,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -695,6 +695,23 @@
     "it": "Avvia i tuoi giochi d'avventura con ScummVM: rilevamento dei giochi, impostazioni per titolo e ripresa da un salvataggio."
    },
    "repo": "mSCUMM"
+  },
+  {
+   "id": "mAMIGA",
+   "name": "mAMIGA",
+   "bundleId": "fr.stephan.mamiga",
+   "category": "games",
+   "desc": {
+    "fr": "Émulateur Amiga avec un catalogue intégré d'environ 144 000 jeux, démos, musiques et programmes, qu'il télécharge et range dans un seul dossier. Le système libre AROS est inclus ; certains jeux exigent un Kickstart d'origine.",
+    "en": "Amiga emulator with a built-in catalogue of about 144,000 games, demos, music files and programs, which it downloads and files in a single folder. The free AROS system is included; some games need an original Kickstart.",
+    "es": "Emulador de Amiga con un catálogo integrado de unos 144 000 juegos, demos, músicas y programas, que descarga y ordena en una sola carpeta. Incluye el sistema libre AROS; algunos juegos exigen un Kickstart original.",
+    "it": "Emulatore Amiga con un catalogo integrato di circa 144.000 giochi, demo, musiche e programmi, che scarica e ordina in una sola cartella. Il sistema libero AROS è incluso; alcuni giochi richiedono un Kickstart originale."
+   },
+   "cats": [
+    "games",
+    "virt"
+   ],
+   "repo": "mAMIGA"
   },
   {
    "id": "SOCiALS",

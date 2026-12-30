@@ -109,8 +109,26 @@ struct Release: Equatable, Codable {
         do {
             guard let tag = try await latestTag(owner: owner, repo: repo) else { return nil }
             if let k = known.first(where: { $0.tag == tag }) { return k }
+            for k in known { if let r = await successor(of: k, tag: tag) { return r } }
         } catch HubError.release {}   // le site refuse ou change de format : l'API tranche
         return try await fetch(owner: owner, repo: repo)
+    }
+
+    /// Release `tag` déduite d'une release connue : même nom de fichier, numéro de version remplacé. Le site confirme que le
+    /// fichier existe et donne sa taille, hors quota ; nil si le nom a changé.
+    private static func successor(of k: Release, tag: String) async -> Release? {
+        let version = VersionCompare.clean(tag), file = k.asset.lastPathComponent.replacingOccurrences(of: k.version, with: version)
+        let url = k.asset.deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent(tag).appendingPathComponent(file)
+        var req = URLRequest(url: url)
+        req.httpMethod = "HEAD"
+        req.setValue("mHUB", forHTTPHeaderField: "User-Agent")
+        req.timeoutInterval = 20
+        req.cachePolicy = .reloadIgnoringLocalCacheData
+        guard let (_, resp) = try? await URLSession.shared.data(for: req), let h = resp as? HTTPURLResponse,
+              h.statusCode == 200, h.expectedContentLength > 0 else { return nil }
+        let f = DateFormatter(); f.locale = Locale(identifier: "en_US_POSIX"); f.dateFormat = "EEE, dd MMM yyyy HH:mm:ss zzz"
+        return Release(tag: tag, version: version, asset: url, size: h.expectedContentLength,
+                       date: h.value(forHTTPHeaderField: "Last-Modified").flatMap(f.date(from:)))
     }
 
     /// Tag de la dernière release, lu dans la redirection de « releases/latest » ; nil si le dépôt n'a aucune release.

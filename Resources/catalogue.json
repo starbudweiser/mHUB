@@ -1,5 +1,5 @@
 {
- "version": 1798286624,
+ "version": 1798635759,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -702,10 +702,10 @@
    "bundleId": "fr.stephan.mamiga",
    "category": "games",
    "desc": {
-    "fr": "Émulateur Amiga avec un catalogue intégré d'environ 144 000 jeux, démos, musiques et programmes, qu'il télécharge et range dans un seul dossier. Le système libre AROS est inclus ; certains jeux exigent un Kickstart d'origine.",
-    "en": "Amiga emulator with a built-in catalogue of about 144,000 games, demos, music files and programs, which it downloads and files in a single folder. The free AROS system is included; some games need an original Kickstart.",
-    "es": "Emulador de Amiga con un catálogo integrado de unos 144 000 juegos, demos, músicas y programas, que descarga y ordena en una sola carpeta. Incluye el sistema libre AROS; algunos juegos exigen un Kickstart original.",
-    "it": "Emulatore Amiga con un catalogo integrato di circa 144.000 giochi, demo, musiche e programmi, che scarica e ordina in una sola cartella. Il sistema libero AROS è incluso; alcuni giochi richiedono un Kickstart originale."
+    "fr": "Émulateur Amiga, de l'Amiga 500 à la CD32, avec une machine PowerPC. Tu choisis ton dossier : il reconnaît jeux, démos et Workbench, essaie chaque titre et trouve ses réglages. Catalogue intégré d'environ 144 000 téléchargements, astuces pour 1 288 jeux et système libre AROS inclus ; certains jeux exigent un Kickstart d'origine.",
+    "en": "Amiga emulator, from the Amiga 500 to the CD32, plus a PowerPC machine. Choose your folder: it recognises games, demos and Workbench disks, tries each title and finds its settings. Built-in catalogue of about 144,000 downloads, tips for 1,288 games and the free AROS system included; some games need an original Kickstart.",
+    "es": "Emulador de Amiga, del Amiga 500 a la CD32, con una máquina PowerPC. Eliges tu carpeta: reconoce juegos, demos y Workbench, prueba cada título y encuentra sus ajustes. Catálogo integrado de unas 144 000 descargas, trucos para 1288 juegos y sistema libre AROS incluido; algunos juegos exigen un Kickstart original.",
+    "it": "Emulatore Amiga, dall'Amiga 500 al CD32, con una macchina PowerPC. Scegli la tua cartella: riconosce giochi, demo e Workbench, prova ogni titolo e trova le impostazioni. Catalogo integrato di circa 144.000 download, trucchi per 1.288 giochi e sistema libero AROS incluso; alcuni giochi richiedono un Kickstart originale."
    },
    "cats": [
     "games",

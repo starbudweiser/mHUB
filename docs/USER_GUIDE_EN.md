@@ -1,6 +1,6 @@
 # mHUB: user guide
 
-Version 1.3.6 · macOS 15 or later (Apple Silicon) · DESKTOP MAC TOOLKIT
+Version 1.3.7 · macOS 15 or later (Apple Silicon) · DESKTOP MAC TOOLKIT
 
 mHUB installs, updates, opens and configures the DESKTOP MAC TOOLKIT apps from a single icon. Each app stays an app of its own.
 
@@ -71,7 +71,7 @@ mHUB follows the system language (French, English, Spanish, Italian, otherwise E
 | Network unavailable, Download failed | check the connection, then "Retry" |
 | Invalid signature: installation refused | do not install the archive by hand; report it on GitHub |
 | Cannot write to the install folder | pick another folder in Settings |
-| The "Checked" time does not move | some repositories did not answer (network or GitHub limit); try again later |
+| The "Checked" time does not move | some repositories did not answer (network or GitHub unavailable); try again later |
 | Waiting for the app to quit | close the app or answer its save prompt, then "Quit and update" |
 
 ## About

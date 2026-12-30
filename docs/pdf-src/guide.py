@@ -2,7 +2,7 @@
 from socle_pdf import *
 
 d = Doc("guide", ("Guide d'utilisation", "User Guide"), "cover-interface.jpg")
-d.version, d.date = "1.3.6", ["25 décembre 2026", "December 25, 2026"]
+d.version, d.date = "1.3.7", ["30 décembre 2026", "December 30, 2026"]
 d.cover(("Installer mHUB, puis installer, mettre à jour, ouvrir et régler les applis du kit.",
          "Set up mHUB, then install, update, open and configure the toolkit apps."))
 d.toc()
@@ -124,7 +124,7 @@ d.add(title(("Dépannage", "Troubleshooting"), ("En cas de souci", "When somethi
             [(["Réseau indisponible, Téléchargement impossible", "Vérifiez la connexion, puis « Réessayer »"], ["Network unavailable, Download failed", "Check the connection, then “Retry”"]),
              (["Signature invalide : installation refusée", "N'installez pas cette archive à la main ; signalez-le sur GitHub"], ["Invalid signature: installation refused", "Do not install that archive by hand; report it on GitHub"]),
              (["Impossible d'écrire dans le dossier d'installation", "Choisissez un autre dossier dans les réglages"], ["Cannot write to the install folder", "Pick another folder in Settings"]),
-             (["La date de « Vérifié » ne change pas", "Des dépôts n'ont pas répondu (réseau ou limite de GitHub) : réessayez plus tard"], ["The “Checked” time does not move", "Some repositories did not answer (network or GitHub limit): try again later"]),
+             (["La date de « Vérifié » ne change pas", "Des dépôts n'ont pas répondu (réseau ou GitHub indisponible) : réessayez plus tard"], ["The “Checked” time does not move", "Some repositories did not answer (network or GitHub unavailable): try again later"]),
              (["En attente de la fermeture de l'appli", "Fermez l'appli ou enregistrez ce qu'elle demande, puis « Quitter et mettre à jour »"], ["Waiting for the app to quit", "Close the app or answer its save prompt, then “Quit and update”"])]) +
       identity("mHUB fait partie du DESKTOP MAC TOOLKIT.", "mHUB is part of the DESKTOP MAC TOOLKIT.") +
       text("Licence MIT, fourni en l'état et sans garantie. Code : <b>github.com/starbudweiser/mHUB</b>. Soutien facultatif : github.com/sponsors/starbudweiser.",

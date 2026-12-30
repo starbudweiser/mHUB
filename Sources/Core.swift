@@ -102,25 +102,47 @@ struct Release: Equatable, Codable {
     let size: Int64
     let date: Date?
 
-    /// Dernière release publique d'un dépôt GitHub.
-    static func fetch(owner: String, repo: String) async throws -> Release {
-        guard let r = try await fetchConditional(owner: owner, repo: repo, etag: nil).release else { throw HubError.release }
-        return r
+    /// Dernière release publique d'un dépôt. L'API de GitHub n'accepte que 60 appels anonymes par heure, moins que le nombre
+    /// d'applis : on lit d'abord le tag par la redirection du site, hors quota, et l'API ne sert que si la release a changé.
+    /// `known` : releases déjà connues (cache, index publié). Renvoie nil si le dépôt n'a aucune release.
+    static func latest(owner: String, repo: String, known: [Release]) async throws -> Release? {
+        do {
+            guard let tag = try await latestTag(owner: owner, repo: repo) else { return nil }
+            if let k = known.first(where: { $0.tag == tag }) { return k }
+        } catch HubError.release {}   // le site refuse ou change de format : l'API tranche
+        return try await fetch(owner: owner, repo: repo)
     }
 
-    /// Avec l'ETag de la dernière réponse, GitHub répond 304 (sans compter dans la limite de 60 requêtes par heure
-    /// des appels anonymes) : `release` vaut alors nil et la copie en cache reste valable.
-    static func fetchConditional(owner: String, repo: String, etag: String?) async throws -> (release: Release?, etag: String?) {
+    /// Tag de la dernière release, lu dans la redirection de « releases/latest » ; nil si le dépôt n'a aucune release.
+    static func latestTag(owner: String, repo: String) async throws -> String? {
+        var req = URLRequest(url: URL(string: "https://github.com/\(owner)/\(repo)/releases/latest")!)
+        req.httpMethod = "HEAD"
+        req.setValue("mHUB", forHTTPHeaderField: "User-Agent")
+        req.timeoutInterval = 20
+        req.cachePolicy = .reloadIgnoringLocalCacheData
+        let resp: URLResponse
+        do { (_, resp) = try await URLSession.shared.data(for: req, delegate: NoRedirect()) } catch { throw HubError.network }
+        guard let h = resp as? HTTPURLResponse, (300..<400).contains(h.statusCode),
+              let to = h.value(forHTTPHeaderField: "Location"), let url = URL(string: to, relativeTo: req.url) else { throw HubError.release }
+        if url.path.hasSuffix("/releases") { return nil }
+        guard let r = url.path.range(of: "/releases/tag/") else { throw HubError.release }
+        return String(url.path[r.upperBound...])
+    }
+
+    private final class NoRedirect: NSObject, URLSessionTaskDelegate {
+        func urlSession(_ session: URLSession, task: URLSessionTask, willPerformHTTPRedirection response: HTTPURLResponse,
+                        newRequest request: URLRequest) async -> URLRequest? { nil }
+    }
+
+    /// Détail de la dernière release (fichier, taille, date) par l'API, soumise au quota.
+    static func fetch(owner: String, repo: String) async throws -> Release {
         var req = URLRequest(url: URL(string: "https://api.github.com/repos/\(owner)/\(repo)/releases/latest")!)
         req.setValue("application/vnd.github+json", forHTTPHeaderField: "Accept")
         req.setValue("mHUB", forHTTPHeaderField: "User-Agent")
         req.timeoutInterval = 20
         req.cachePolicy = .reloadIgnoringLocalCacheData
-        if let etag { req.setValue(etag, forHTTPHeaderField: "If-None-Match") }
         let (data, resp): (Data, URLResponse)
         do { (data, resp) = try await URLSession.shared.data(for: req) } catch { throw HubError.network }
-        if (resp as? HTTPURLResponse)?.statusCode == 304 { return (nil, etag) }
-        let newTag = (resp as? HTTPURLResponse)?.value(forHTTPHeaderField: "ETag")
         guard (resp as? HTTPURLResponse)?.statusCode == 200,
               let json = try JSONSerialization.jsonObject(with: data) as? [String: Any],
               let tag = json["tag_name"] as? String else { throw HubError.release }
@@ -128,7 +150,20 @@ struct Release: Equatable, Codable {
         let pick = assets.first { ($0["name"] as? String ?? "").contains("arm64") } ?? assets.first
         guard let a = pick, let s = a["browser_download_url"] as? String, let url = URL(string: s) else { throw HubError.release }
         let date = (json["published_at"] as? String).flatMap { ISO8601DateFormatter().date(from: $0) }
-        return (Release(tag: tag, version: VersionCompare.clean(tag), asset: url, size: (a["size"] as? NSNumber)?.int64Value ?? 0, date: date), newTag)
+        return Release(tag: tag, version: VersionCompare.clean(tag), asset: url, size: (a["size"] as? NSNumber)?.int64Value ?? 0, date: date)
+    }
+
+    /// Index des releases publié dans le dépôt mHUB (tools/gen_releases.py) : remplit d'un coup le cache d'un premier lancement.
+    /// Il n'a pas besoin d'être à jour : une entrée ne sert que si son tag est bien celui que GitHub annonce.
+    static func index(owner: String) async -> [String: Release] {
+        var req = URLRequest(url: URL(string: "https://raw.githubusercontent.com/starbudweiser/mHUB/main/Resources/releases.json")!)
+        req.setValue("mHUB", forHTTPHeaderField: "User-Agent")
+        req.timeoutInterval = 20
+        req.cachePolicy = .reloadIgnoringLocalCacheData
+        let dec = JSONDecoder(); dec.dateDecodingStrategy = .iso8601
+        guard let (data, resp) = try? await URLSession.shared.data(for: req), (resp as? HTTPURLResponse)?.statusCode == 200,
+              let all = try? dec.decode([String: Release].self, from: data) else { return [:] }
+        return all.filter { $0.value.asset.absoluteString.hasPrefix("https://github.com/\(owner)/") }
     }
 }
 

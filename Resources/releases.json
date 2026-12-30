@@ -1,0 +1,443 @@
+{
+ "ARCHiVES": {
+  "tag": "v1.0.4",
+  "version": "1.0.4",
+  "asset": "https://github.com/starbudweiser/ARCHiVES/releases/download/v1.0.4/ARCHiVES-1.0.4-macOS-arm64.zip",
+  "size": 1415640,
+  "date": "2026-12-25T11:01:53Z"
+ },
+ "MAiLS": {
+  "tag": "v1.12.8",
+  "version": "1.12.8",
+  "asset": "https://github.com/starbudweiser/MAiLS/releases/download/v1.12.8/MAiLS-1.12.8-macOS-arm64.zip",
+  "size": 11812749,
+  "date": "2026-12-26T12:32:21Z"
+ },
+ "MiCONE": {
+  "tag": "v2.2.6",
+  "version": "2.2.6",
+  "asset": "https://github.com/starbudweiser/MiCONE/releases/download/v2.2.6/MiCONE-2.2.6.zip",
+  "size": 697984,
+  "date": "2026-12-25T11:03:56Z"
+ },
+ "SOCiALS": {
+  "tag": "v2.1.3",
+  "version": "2.1.3",
+  "asset": "https://github.com/starbudweiser/SOCiALS/releases/download/v2.1.3/SOCiALS.zip",
+  "size": 19286432,
+  "date": "2026-12-03T15:04:35Z"
+ },
+ "TESSERaCT": {
+  "tag": "v1.1.1",
+  "version": "1.1.1",
+  "asset": "https://github.com/starbudweiser/TESSERaCT/releases/download/v1.1.1/TESSERaCT.zip",
+  "size": 42047463,
+  "date": "2026-12-28T18:02:28Z"
+ },
+ "hdCLEANER": {
+  "tag": "v1.9.6",
+  "version": "1.9.6",
+  "asset": "https://github.com/starbudweiser/hdCLEANER/releases/download/v1.9.6/hdCLEANER-1.9.6.zip",
+  "size": 2503885,
+  "date": "2026-12-17T23:31:11Z"
+ },
+ "iCONIQ": {
+  "tag": "v1.1.9",
+  "version": "1.1.9",
+  "asset": "https://github.com/starbudweiser/iCONIQ/releases/download/v1.1.9/iCONIQ.zip",
+  "size": 1495288,
+  "date": "2026-12-25T11:05:07Z"
+ },
+ "kYNEDIT": {
+  "tag": "v1.1.1",
+  "version": "1.1.1",
+  "asset": "https://github.com/starbudweiser/KyNEDIT/releases/download/v1.1.1/kYNEDIT-1.1.1.zip",
+  "size": 21949379,
+  "date": "2026-12-26T12:12:31Z"
+ },
+ "mAMIGA": {
+  "tag": "v1.8.0",
+  "version": "1.8.0",
+  "asset": "https://github.com/starbudweiser/mAMIGA/releases/download/v1.8.0/mAMIGA.zip",
+  "size": 42523199,
+  "date": "2026-12-29T18:19:12Z"
+ },
+ "mBACKUP": {
+  "tag": "v1.1.3",
+  "version": "1.1.3",
+  "asset": "https://github.com/starbudweiser/mBACKUP/releases/download/v1.1.3/mBACKUP-1.1.3.zip",
+  "size": 960401,
+  "date": "2026-11-28T15:03:32Z"
+ },
+ "mCASTING": {
+  "tag": "v2.10.1",
+  "version": "2.10.1",
+  "asset": "https://github.com/starbudweiser/mCASTING/releases/download/v2.10.1/mCASTING-2.10.1.zip",
+  "size": 3385867,
+  "date": "2026-12-26T12:20:25Z"
+ },
+ "mCLEAN": {
+  "tag": "v1.4.4",
+  "version": "1.4.4",
+  "asset": "https://github.com/starbudweiser/mCLEAN/releases/download/v1.4.4/mCLEAN-1.4.4.zip",
+  "size": 554323,
+  "date": "2026-12-25T11:02:48Z"
+ },
+ "mCLOUD": {
+  "tag": "v1.0.16",
+  "version": "1.0.16",
+  "asset": "https://github.com/starbudweiser/mCLOUD/releases/download/v1.0.16/mCLOUD-1.0.16-macOS.zip",
+  "size": 65613552,
+  "date": "2026-12-25T11:13:56Z"
+ },
+ "mCONTACTS": {
+  "tag": "v1.0.5",
+  "version": "1.0.5",
+  "asset": "https://github.com/starbudweiser/mCONTACTS/releases/download/v1.0.5/mCONTACTS.zip",
+  "size": 3185815,
+  "date": "2026-12-26T12:26:58Z"
+ },
+ "mDESK": {
+  "tag": "v1.0.4",
+  "version": "1.0.4",
+  "asset": "https://github.com/starbudweiser/mDESK/releases/download/v1.0.4/mDESK-1.0.4-macOS-arm64.zip",
+  "size": 352604,
+  "date": "2026-12-07T17:51:29Z"
+ },
+ "mDOSBOX": {
+  "tag": "v1.1.9",
+  "version": "1.1.9",
+  "asset": "https://github.com/starbudweiser/mDOSBOX/releases/download/v1.1.9/mDOSBOX-1.1.9.zip",
+  "size": 46463941,
+  "date": "2026-12-26T22:42:56Z"
+ },
+ "mDOWN": {
+  "tag": "v1.1.6",
+  "version": "1.1.6",
+  "asset": "https://github.com/starbudweiser/mDOWN/releases/download/v1.1.6/mDOWN-1.1.6.zip",
+  "size": 1375209,
+  "date": "2026-12-25T14:27:03Z"
+ },
+ "mDROiD": {
+  "tag": "v1.1.3",
+  "version": "1.1.3",
+  "asset": "https://github.com/starbudweiser/mDROiD/releases/download/v1.1.3/mDROiD-1.1.3.zip",
+  "size": 1803900,
+  "date": "2026-12-26T12:16:04Z"
+ },
+ "mETAS": {
+  "tag": "v1.0.2",
+  "version": "1.0.2",
+  "asset": "https://github.com/starbudweiser/mETAS/releases/download/v1.0.2/mETAS-1.0.2.zip",
+  "size": 1155937,
+  "date": "2026-12-25T20:51:32Z"
+ },
+ "mFONTS": {
+  "tag": "v1.18.2",
+  "version": "1.18.2",
+  "asset": "https://github.com/starbudweiser/mFONTS/releases/download/v1.18.2/mFONTS-1.18.2.zip",
+  "size": 6078093,
+  "date": "2026-12-26T12:31:05Z"
+ },
+ "mGIT": {
+  "tag": "v1.5.5",
+  "version": "1.5.5",
+  "asset": "https://github.com/starbudweiser/mGIT/releases/download/v1.5.5/mGIT-1.5.5.zip",
+  "size": 5223917,
+  "date": "2026-12-25T14:28:41Z"
+ },
+ "mHAZE": {
+  "tag": "v1.2.2",
+  "version": "1.2.2",
+  "asset": "https://github.com/starbudweiser/mHAZE/releases/download/v1.2.2/mHAZE.zip",
+  "size": 1601465,
+  "date": "2026-12-26T12:27:46Z"
+ },
+ "mINFO": {
+  "tag": "v1.1.1",
+  "version": "1.1.1",
+  "asset": "https://github.com/starbudweiser/mINFO/releases/download/v1.1.1/mINFO-1.1.1.zip",
+  "size": 4584471,
+  "date": "2026-12-08T18:14:12Z"
+ },
+ "mISO": {
+  "tag": "v1.1.1",
+  "version": "1.1.1",
+  "asset": "https://github.com/starbudweiser/mISO/releases/download/v1.1.1/mISO.zip",
+  "size": 2634225,
+  "date": "2026-12-25T20:50:58Z"
+ },
+ "mKOBO": {
+  "tag": "v1.4.0",
+  "version": "1.4.0",
+  "asset": "https://github.com/starbudweiser/mKOBO/releases/download/v1.4.0/mKOBO-1.4.0-macOS-arm64.zip",
+  "size": 1803125,
+  "date": "2026-12-03T22:22:35Z"
+ },
+ "mKVMP4": {
+  "tag": "v1.0.1",
+  "version": "1.0.1",
+  "asset": "https://github.com/starbudweiser/mKVMP4/releases/download/v1.0.1/mKVMP4-1.0.1-macOS-arm64.zip",
+  "size": 22925733,
+  "date": "2026-12-02T16:14:58Z"
+ },
+ "mLINKS": {
+  "tag": "v1.1.7",
+  "version": "1.1.7",
+  "asset": "https://github.com/starbudweiser/mLINKS/releases/download/v1.1.7/mLINKS.zip",
+  "size": 656310,
+  "date": "2026-12-25T11:11:00Z"
+ },
+ "mMOUSE": {
+  "tag": "v1.4.4",
+  "version": "1.4.4",
+  "asset": "https://github.com/starbudweiser/mMOUSE/releases/download/v1.4.4/mMOUSE.zip",
+  "size": 2645143,
+  "date": "2026-12-25T21:49:57Z"
+ },
+ "mMTP": {
+  "tag": "v1.0.3",
+  "version": "1.0.3",
+  "asset": "https://github.com/starbudweiser/mMTP/releases/download/v1.0.3/mMTP-1.0.3-macOS.zip",
+  "size": 1778326,
+  "date": "2026-12-26T12:15:19Z"
+ },
+ "mPARLE": {
+  "tag": "v1.0.6",
+  "version": "1.0.6",
+  "asset": "https://github.com/starbudweiser/mPARLE/releases/download/v1.0.6/mPARLE-1.0.6.zip",
+  "size": 551507,
+  "date": "2026-12-25T19:50:41Z"
+ },
+ "mPASTE": {
+  "tag": "v1.0.5",
+  "version": "1.0.5",
+  "asset": "https://github.com/starbudweiser/mPASTE/releases/download/v1.0.5/mPASTE.zip",
+  "size": 1047409,
+  "date": "2026-12-02T16:11:50Z"
+ },
+ "mPDF": {
+  "tag": "v1.1.13",
+  "version": "1.1.13",
+  "asset": "https://github.com/starbudweiser/mPDF/releases/download/v1.1.13/mPDF-1.1.13-macOS.zip",
+  "size": 1186406,
+  "date": "2026-12-25T11:38:04Z"
+ },
+ "mPIE": {
+  "tag": "v1.0.5",
+  "version": "1.0.5",
+  "asset": "https://github.com/starbudweiser/mPIE/releases/download/v1.0.5/mPIE.zip",
+  "size": 922825,
+  "date": "2026-12-25T11:06:08Z"
+ },
+ "mPIXELS": {
+  "tag": "v1.3.6",
+  "version": "1.3.6",
+  "asset": "https://github.com/starbudweiser/mPIXELS/releases/download/v1.3.6/mPIXELS-1.3.6.zip",
+  "size": 44464002,
+  "date": "2026-12-20T12:50:20Z"
+ },
+ "mREVIEW": {
+  "tag": "v1.9.3",
+  "version": "1.9.3",
+  "asset": "https://github.com/starbudweiser/mREVIEW/releases/download/v1.9.3/mFRAMES.zip",
+  "size": 4440129,
+  "date": "2026-12-25T21:48:11Z"
+ },
+ "mRING": {
+  "tag": "v1.2.0",
+  "version": "1.2.0",
+  "asset": "https://github.com/starbudweiser/mRING/releases/download/v1.2.0/mRING.zip",
+  "size": 1150155,
+  "date": "2026-12-15T21:47:42Z"
+ },
+ "mSCREENS": {
+  "tag": "v1.4.4",
+  "version": "1.4.4",
+  "asset": "https://github.com/starbudweiser/mSCREENS/releases/download/v1.4.4/mSCREENS-1.4.4.zip",
+  "size": 1043202,
+  "date": "2026-12-03T22:13:38Z"
+ },
+ "mSCUMM": {
+  "tag": "v1.0.17",
+  "version": "1.0.17",
+  "asset": "https://github.com/starbudweiser/mSCUMM/releases/download/v1.0.17/mSCUMM-1.0.17.zip",
+  "size": 191969647,
+  "date": "2026-12-26T22:26:14Z"
+ },
+ "mSIGNS": {
+  "tag": "v1.1.1",
+  "version": "1.1.1",
+  "asset": "https://github.com/starbudweiser/mSIGNS/releases/download/v1.1.1/mSIGNS-1.1.1.zip",
+  "size": 2239573,
+  "date": "2026-12-25T14:27:47Z"
+ },
+ "mSILENCE": {
+  "tag": "v1.0.2",
+  "version": "1.0.2",
+  "asset": "https://github.com/starbudweiser/mSILENCE/releases/download/v1.0.2/mSILENCE.zip",
+  "size": 786560,
+  "date": "2026-12-25T11:09:49Z"
+ },
+ "mSIZER": {
+  "tag": "v1.4.1",
+  "version": "1.4.1",
+  "asset": "https://github.com/starbudweiser/mSIZER/releases/download/v1.4.1/mSIZER-1.4.1.zip",
+  "size": 1567615,
+  "date": "2026-12-25T11:12:06Z"
+ },
+ "mSLICE": {
+  "tag": "v1.27.2",
+  "version": "1.27.2",
+  "asset": "https://github.com/starbudweiser/mSLICE/releases/download/v1.27.2/mSLICE-1.27.2-macOS-arm64.zip",
+  "size": 34634067,
+  "date": "2026-12-26T12:42:57Z"
+ },
+ "mSNAP": {
+  "tag": "v1.0.6",
+  "version": "1.0.6",
+  "asset": "https://github.com/starbudweiser/mSNAP/releases/download/v1.0.6/mSNAP-1.0.6.zip",
+  "size": 15182730,
+  "date": "2026-12-26T12:57:39Z"
+ },
+ "mSOUND": {
+  "tag": "v1.5.0",
+  "version": "1.5.0",
+  "asset": "https://github.com/starbudweiser/mSOUND/releases/download/v1.5.0/mSOUND-1.5.0-macOS-arm64.zip",
+  "size": 1182466,
+  "date": "2026-12-29T17:22:46Z"
+ },
+ "mSPACES": {
+  "tag": "1.0.5",
+  "version": "1.0.5",
+  "asset": "https://github.com/starbudweiser/mSPACES/releases/download/1.0.5/mSPACES.zip",
+  "size": 133418,
+  "date": "2026-12-26T12:18:53Z"
+ },
+ "mSTAGRAM": {
+  "tag": "v1.1.1",
+  "version": "1.1.1",
+  "asset": "https://github.com/starbudweiser/mSTAGRAM/releases/download/v1.1.1/mSTAGRAM-1.1.1-macOS.zip",
+  "size": 154584,
+  "date": "2026-12-01T12:15:25Z"
+ },
+ "mSTICK": {
+  "tag": "v1.1.6",
+  "version": "1.1.6",
+  "asset": "https://github.com/starbudweiser/mSTICK/releases/download/v1.1.6/mSTICK.zip",
+  "size": 1051227,
+  "date": "2026-12-25T11:07:20Z"
+ },
+ "mSYNCH": {
+  "tag": "v1.0.5",
+  "version": "1.0.5",
+  "asset": "https://github.com/starbudweiser/mSYNCH/releases/download/v1.0.5/mSYNCH.zip",
+  "size": 1332800,
+  "date": "2026-12-26T12:44:31Z"
+ },
+ "mTAB": {
+  "tag": "v1.0.3",
+  "version": "1.0.3",
+  "asset": "https://github.com/starbudweiser/mTAB/releases/download/v1.0.3/mTAB-1.0.3-macOS.zip",
+  "size": 542930,
+  "date": "2026-12-26T12:32:57Z"
+ },
+ "mTALKIE": {
+  "tag": "v2.2.2",
+  "version": "2.2.2",
+  "asset": "https://github.com/starbudweiser/mTALKIE/releases/download/v2.2.2/mTALKIE-2.2.2.zip",
+  "size": 982563,
+  "date": "2026-12-03T18:24:10Z"
+ },
+ "mTAPES": {
+  "tag": "v1.3.2",
+  "version": "1.3.2",
+  "asset": "https://github.com/starbudweiser/mTAPES/releases/download/v1.3.2/mTAPES-1.3.2-macOS-arm64.zip",
+  "size": 1813558,
+  "date": "2026-12-25T21:51:36Z"
+ },
+ "mTHEATER": {
+  "tag": "v1.0.1",
+  "version": "1.0.1",
+  "asset": "https://github.com/starbudweiser/mTHEATER/releases/download/v1.0.1/mTHEATER-1.0.1-macOS.zip",
+  "size": 793748,
+  "date": "2026-12-01T12:08:01Z"
+ },
+ "mTOKENS": {
+  "tag": "v1.0.6",
+  "version": "1.0.6",
+  "asset": "https://github.com/starbudweiser/mTOKENS/releases/download/v1.0.6/mTOKENS.zip",
+  "size": 774919,
+  "date": "2026-12-26T12:33:35Z"
+ },
+ "mTORRENT": {
+  "tag": "v1.2.5",
+  "version": "1.2.5",
+  "asset": "https://github.com/starbudweiser/mTORRENT/releases/download/v1.2.5/mTORRENT-1.2.5-macOS-arm64.zip",
+  "size": 4728285,
+  "date": "2026-12-17T14:12:07Z"
+ },
+ "mTRIM": {
+  "tag": "v1.2.2",
+  "version": "1.2.2",
+  "asset": "https://github.com/starbudweiser/mTRIM/releases/download/v1.2.2/mTRIM-1.2.2-macOS-arm64.zip",
+  "size": 23356553,
+  "date": "2026-12-25T19:50:00Z"
+ },
+ "mUGGINFACE": {
+  "tag": "v1.0.16",
+  "version": "1.0.16",
+  "asset": "https://github.com/starbudweiser/mUGGINFACE/releases/download/v1.0.16/mUGGINFACE-1.0.16.zip",
+  "size": 1031170,
+  "date": "2026-12-29T13:55:00Z"
+ },
+ "mVECTOR": {
+  "tag": "v1.0.0",
+  "version": "1.0.0",
+  "asset": "https://github.com/starbudweiser/mVECTOR/releases/download/v1.0.0/mVECTOR.zip",
+  "size": 7169918,
+  "date": "2026-12-06T23:02:33Z"
+ },
+ "mVIEW": {
+  "tag": "v1.3.1",
+  "version": "1.3.1",
+  "asset": "https://github.com/starbudweiser/mVIEW/releases/download/v1.3.1/mVIEW-1.3.1.zip",
+  "size": 647562,
+  "date": "2026-12-01T12:57:37Z"
+ },
+ "mZSH": {
+  "tag": "v1.0.1",
+  "version": "1.0.1",
+  "asset": "https://github.com/starbudweiser/mZSH/releases/download/v1.0.1/mZSH-1.0.1.zip",
+  "size": 2783080,
+  "date": "2026-12-26T12:14:43Z"
+ },
+ "qLOOKS": {
+  "tag": "v1.7.0",
+  "version": "1.7.0",
+  "asset": "https://github.com/starbudweiser/qLOOKS/releases/download/v1.7.0/qLOOKS-1.7.0.zip",
+  "size": 10973145,
+  "date": "2026-12-15T23:26:12Z"
+ },
+ "qNOTES": {
+  "tag": "v1.0.7",
+  "version": "1.0.7",
+  "asset": "https://github.com/starbudweiser/qNOTES/releases/download/v1.0.7/qNOTES.zip",
+  "size": 1016483,
+  "date": "2026-12-25T11:08:49Z"
+ },
+ "sHADEX": {
+  "tag": "v1.0.2",
+  "version": "1.0.2",
+  "asset": "https://github.com/starbudweiser/sHADEX/releases/download/v1.0.2/sHADEX.zip",
+  "size": 10129596,
+  "date": "2026-12-26T12:35:10Z"
+ },
+ "wCLAUDE": {
+  "tag": "v1.7.0",
+  "version": "1.7.0",
+  "asset": "https://github.com/starbudweiser/wCLAUDE/releases/download/v1.7.0/wCLAUDE-1.7.0-macOS-arm64.zip",
+  "size": 128855180,
+  "date": "2026-12-14T14:37:39Z"
+ }
+}

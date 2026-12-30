@@ -1,15 +1,17 @@
 #!/bin/zsh
 # Publie le catalogue des applis (descriptifs, catégories, applis ajoutées ou retirées) sans nouvelle version de mHUB.
 # Usage : tools/publier_catalogue.sh [message de commit]
-# Régénère Resources/catalogue.json, le commite, le pousse sur main et vérifie que GitHub le sert.
+# Régénère Resources/catalogue.json et Resources/releases.json (index des versions), les commite, les pousse sur main et vérifie que GitHub le sert.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 python3 tools/gen_catalogue.py
-if git diff --quiet -- Resources/catalogue.json tools/gen_catalogue.py; then
+python3 tools/gen_releases.py
+F=(Resources/catalogue.json Resources/releases.json tools/gen_catalogue.py)
+if git diff --quiet -- $F; then
   echo "Catalogue inchangé : rien à publier."; exit 0
 fi
 MSG="${1:-Catalogue : mise à jour des applis et des descriptifs}"
-git add Resources/catalogue.json tools/gen_catalogue.py
+git add $F
 git commit -q -m "$MSG
 
 Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"

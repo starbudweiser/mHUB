@@ -35,6 +35,12 @@ final class SelfUpdate: ObservableObject {
     func check() async {
         state = .checking
         do {
+            // Tag lu hors quota ; l'API ne sert que si une version plus récente existe.
+            if let tag = try? await Release.latestTag(owner: "starbudweiser", repo: "mHUB"), !VersionCompare.isNewer(tag, than: currentVersion) {
+                UserDefaults.standard.set(Date(), forKey: "selfLastCheck")
+                state = .upToDate
+                return
+            }
             let r = try await Release.fetch(owner: "starbudweiser", repo: "mHUB")
             UserDefaults.standard.set(Date(), forKey: "selfLastCheck")
             release = r

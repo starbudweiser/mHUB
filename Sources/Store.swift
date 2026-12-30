@@ -33,10 +33,6 @@ enum Prefs {
         get { (d.data(forKey: "releasesCache")).flatMap { try? JSONDecoder().decode([String: Release].self, from: $0) } ?? [:] }
         set { d.set(try? JSONEncoder().encode(newValue), forKey: "releasesCache") }
     }
-    static var releaseEtags: [String: String] {
-        get { d.dictionary(forKey: "releaseEtags") as? [String: String] ?? [:] }
-        set { d.set(newValue, forKey: "releaseEtags") }
-    }
     static var installDir: URL {
         get {
             if let p = d.string(forKey: "installDir") { return URL(fileURLWithPath: p) }
@@ -72,6 +68,7 @@ final class Store: ObservableObject {
     // MARK: Démarrage
 
     func start() {
+        Prefs.d.removeObject(forKey: "releaseEtags")   // laissé par les versions jusqu'à 1.3.6
         scan()
         NSWorkspace.shared.notificationCenter.addObserver(forName: NSWorkspace.didLaunchApplicationNotification, object: nil, queue: .main) { _ in Task { @MainActor in Store.shared.refreshRunning(); Store.shared.scan() } }
         NSWorkspace.shared.notificationCenter.addObserver(forName: NSWorkspace.didTerminateApplicationNotification, object: nil, queue: .main) { _ in Task { @MainActor in Store.shared.refreshRunning(); Store.shared.scan() } }
@@ -138,23 +135,28 @@ final class Store: ObservableObject {
         defer { checking = false }
         scan()
         if let c = await Catalog.fetchNewer(than: catalog) { catalog = c }
-        var etags = Prefs.releaseEtags
+        // L'index ne sert qu'aux applis encore inconnues (premier lancement, ajouts au catalogue).
+        let index = apps.contains { $0.repo != nil && releases[$0.id] == nil } ? await Release.index(owner: catalog.owner) : [:]
         var failures = 0
-        await withTaskGroup(of: (String, (release: Release?, etag: String?)?).self) { group in
-            for a in apps {
-                guard let repo = a.repo else { continue }
-                let owner = catalog.owner
-                // Sans copie en cache, l'ETag ne sert à rien : on redemande la release complète.
-                let tag = releases[a.id] == nil ? nil : etags[a.id]
-                group.addTask { (a.id, try? await Release.fetchConditional(owner: owner, repo: repo, etag: tag)) }
+        let owner = catalog.owner
+        var todo = apps.compactMap { a in a.repo.map { (id: a.id, repo: $0, known: [releases[a.id], index[a.id]].compactMap { $0 }) } }[...]
+        await withTaskGroup(of: (String, Result<Release?, Error>).self) { group in
+            func next() {
+                guard let a = todo.popFirst() else { return }
+                group.addTask {
+                    do { return (a.id, .success(try await Release.latest(owner: owner, repo: a.repo, known: a.known))) }
+                    catch { return (a.id, .failure(error)) }
+                }
             }
+            for _ in 0..<8 { next() }
             for await (id, r) in group {
-                guard let r else { failures += 1; continue }
-                if let rel = r.release { releases[id] = rel }
-                if let e = r.etag { etags[id] = e }
+                switch r {
+                case .success(let rel): if let rel, releases[id] != rel { releases[id] = rel }
+                case .failure: failures += 1
+                }
+                next()
             }
         }
-        Prefs.releaseEtags = etags
         // Si des dépôts n'ont pas répondu (limite de GitHub, réseau), on ne prétend pas avoir tout vérifié.
         if failures == 0 { lastCheck = Date(); Prefs.lastCheck = lastCheck }
         Prefs.releasesCache = releases
@@ -181,12 +183,20 @@ final class Store: ObservableObject {
         guard let repo = a.repo else { return }
         tasks[a.id] = .preparing
         do {
-            let rel: Release
+            var rel: Release
             if let r = releases[a.id] { rel = r } else { rel = try await Release.fetch(owner: catalog.owner, repo: repo) }
             releases[a.id] = rel
             tasks[a.id] = .downloading(0)
             let id = a.id
-            let zip = try await Net.download(rel.asset) { p in Task { @MainActor in Store.shared.progress(id, p) } }
+            let onProgress: @Sendable (Double) -> Void = { p in Task { @MainActor in Store.shared.progress(id, p) } }
+            let zip: URL
+            do { zip = try await Net.download(rel.asset, progress: onProgress) } catch HubError.download {
+                // Fichier remplacé dans une release déjà connue : on relit son adresse, une fois.
+                let fresh = try await Release.fetch(owner: catalog.owner, repo: repo)
+                guard fresh.asset != rel.asset else { throw HubError.download }
+                rel = fresh; releases[a.id] = fresh
+                zip = try await Net.download(rel.asset, progress: onProgress)
+            }
             defer { try? FileManager.default.removeItem(at: zip) }
             tasks[a.id] = .verifying
             let work = FileManager.default.temporaryDirectory.appendingPathComponent("mhub-\(UUID().uuidString)")

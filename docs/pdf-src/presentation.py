@@ -43,8 +43,8 @@ d.add(title(("Fonctionnement", "How it works"), ("Quatre étapes", "Four steps")
               "<b>Update.</b> Compares versions every day. If the app is open, “Quit and update” stops it, installs the new version and relaunches it."),
              ("<b>Lancer et régler.</b> Ouvre l'appli, ouvre ses réglages quand elle le permet, coupe ou remet son icône de barre des menus.",
               "<b>Launch and configure.</b> Opens the app, opens its settings when it offers them, switches its menu bar icon on or off.")]) +
-      note(("Les vérifications de version utilisent des requêtes conditionnelles : quand rien n'a changé, GitHub répond « inchangé » sans entamer sa limite horaire.",
-            "Version checks use conditional requests: when nothing has changed, GitHub answers “unchanged” without using up its hourly limit.")),
+      note(("mHUB lit les numéros de version sur le site de GitHub, sans compte : la limite horaire de son API ne bloque plus la vérification.",
+            "mHUB reads version numbers from the GitHub website, with no account: the hourly limit of its API no longer blocks the check.")),
       ("Fonctionnement", "How it works"))
 
 # 3 -------------------------------------------------------------------------------------------------------------------------------

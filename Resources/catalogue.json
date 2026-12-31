@@ -1,5 +1,5 @@
 {
- "version": 1798635759,
+ "version": 1798731186,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -169,6 +169,19 @@
     "it": "Memorizza e ripristina la posizione di icone e finestre in base agli schermi collegati."
    },
    "repo": "mDESK"
+  },
+  {
+   "id": "mDOCK",
+   "name": "mDOCK",
+   "bundleId": "fr.stephan.mdock",
+   "category": "system",
+   "desc": {
+    "fr": "Un clic sur un dossier d'applis du Dock l'ouvre rangé par thème, avec ce que fait chaque appli. Tiroirs, quartiers, arc ou grille, au choix pour chaque dossier. Recherche par nom ou par usage. Tiens un fichier au-dessus du dossier : seules les applis capables de l'ouvrir restent éclairées. Le Dock d'Apple reste en place. Demande une autorisation de macOS pour répondre au clic.",
+    "en": "Click a folder of apps in the Dock and it opens sorted by theme, with what each app does. Drawers, blocks, arc or grid, chosen for each folder. Search by name or by use. Hold a file over the folder: only the apps that can open it stay lit. Apple's Dock stays in place. Needs a macOS permission to answer the click.",
+    "es": "Haz clic en una carpeta de apps del Dock y se abre ordenada por temas, con lo que hace cada app. Cajones, barrios, arco o cuadrícula, a elegir para cada carpeta. Búsqueda por nombre o por uso. Mantén un archivo sobre la carpeta: solo quedan iluminadas las apps que pueden abrirlo. El Dock de Apple sigue en su sitio. Necesita un permiso de macOS para responder al clic.",
+    "it": "Fai clic su una cartella di app nel Dock e si apre ordinata per tema, con ciò che fa ogni app. Cassetti, quartieri, arco o griglia, a scelta per ogni cartella. Ricerca per nome o per uso. Tieni un file sopra la cartella: restano illuminate solo le app che possono aprirlo. Il Dock di Apple resta al suo posto. Richiede un permesso di macOS per rispondere al clic."
+   },
+   "repo": "mDOCK"
   },
   {
    "id": "mDOSBOX",

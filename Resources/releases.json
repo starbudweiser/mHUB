@@ -28,11 +28,11 @@
   "date": "2026-12-03T15:04:35Z"
  },
  "TESSERaCT": {
-  "tag": "v1.1.1",
-  "version": "1.1.1",
-  "asset": "https://github.com/starbudweiser/TESSERaCT/releases/download/v1.1.1/TESSERaCT.zip",
-  "size": 42047463,
-  "date": "2026-12-28T18:02:28Z"
+  "tag": "v1.1.2",
+  "version": "1.1.2",
+  "asset": "https://github.com/starbudweiser/TESSERaCT/releases/download/v1.1.2/TESSERaCT.zip",
+  "size": 42046236,
+  "date": "2026-12-31T14:23:04Z"
  },
  "hdCLEANER": {
   "tag": "v1.9.6",
@@ -103,6 +103,13 @@
   "asset": "https://github.com/starbudweiser/mDESK/releases/download/v1.0.4/mDESK-1.0.4-macOS-arm64.zip",
   "size": 352604,
   "date": "2026-12-07T17:51:29Z"
+ },
+ "mDOCK": {
+  "tag": "v1.0.1",
+  "version": "1.0.1",
+  "asset": "https://github.com/starbudweiser/mDOCK/releases/download/v1.0.1/mDOCK.zip",
+  "size": 1992244,
+  "date": "2026-12-31T15:39:39Z"
  },
  "mDOSBOX": {
   "tag": "v1.1.9",

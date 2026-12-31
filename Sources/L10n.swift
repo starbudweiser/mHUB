@@ -25,6 +25,7 @@ enum L {
     static let tables: [String: [String: String]] = ["fr": fr, "en": en, "es": es, "it": it]
 
     private static let fr: [String: String] = [
+        "access.why": "mHUB s'en sert pour ouvrir les réglages d'une appli à votre demande.",
         "app.tagline": "Installe, met à jour et lance les applis du Mac Desktop Toolkit depuis une seule icône.",
         "nav.library": "Bibliothèque", "nav.categories": "Catégories", "nav.all": "Toutes", "nav.installed": "Installées",
         "nav.updates": "Mises à jour", "nav.notInstalled": "Non installées", "nav.activity": "Activité",
@@ -69,6 +70,7 @@ enum L {
     ]
 
     private static let en: [String: String] = [
+        "access.why": "mHUB uses it to open an app's settings when you ask for them.",
         "app.tagline": "Install, update and launch the Mac Desktop Toolkit apps from a single icon.",
         "nav.library": "Library", "nav.categories": "Categories", "nav.all": "All", "nav.installed": "Installed",
         "nav.updates": "Updates", "nav.notInstalled": "Not installed", "nav.activity": "Activity",
@@ -113,6 +115,7 @@ enum L {
     ]
 
     private static let es: [String: String] = [
+        "access.why": "mHUB lo usa para abrir los ajustes de una app cuando se le pide.",
         "app.tagline": "Instala, actualiza y abre las apps del Mac Desktop Toolkit desde un solo icono.",
         "nav.library": "Biblioteca", "nav.categories": "Categorías", "nav.all": "Todas", "nav.installed": "Instaladas",
         "nav.updates": "Actualizaciones", "nav.notInstalled": "No instaladas", "nav.activity": "Actividad",
@@ -157,6 +160,7 @@ enum L {
     ]
 
     private static let it: [String: String] = [
+        "access.why": "mHUB lo usa per aprire le impostazioni di un'app su richiesta.",
         "app.tagline": "Installa, aggiorna e apri le app del Mac Desktop Toolkit da una sola icona.",
         "nav.library": "Libreria", "nav.categories": "Categorie", "nav.all": "Tutte", "nav.installed": "Installate",
         "nav.updates": "Aggiornamenti", "nav.notInstalled": "Non installate", "nav.activity": "Attività",

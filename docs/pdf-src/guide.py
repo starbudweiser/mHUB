@@ -67,10 +67,10 @@ d.add(title(("Applis", "Apps"), ("Les boutons", "The buttons")) +
 
 d.add(title(("Applis", "Apps"), ("Ouvrir, régler, quitter", "Open, configure, quit")) +
       h3(("Réglages d'une appli", "An app's settings")) +
-      text("« Réglages » ouvre les réglages de l'appli choisie. Selon l'appli, mHUB passe par une adresse dédiée ou actionne son menu « Réglages… », en la lançant au besoin. La seconde méthode demande l'autorisation Accessibilité.",
-           "“Settings” opens the settings of the selected app. Depending on the app, mHUB uses a dedicated address or triggers its “Settings…” menu item, launching the app if needed. The second method requires the Accessibility permission.") +
-      note(("Réglages Système > Confidentialité et sécurité > Accessibilité : activez mHUB, puis cliquez de nouveau sur « Réglages ».",
-            "System Settings > Privacy & Security > Accessibility: enable mHUB, then click “Settings” again.")) +
+      text("« Réglages » ouvre les réglages de l'appli choisie. Selon l'appli, mHUB passe par une adresse dédiée ou actionne son menu « Réglages… », en la lançant au besoin. La seconde méthode demande une autorisation.",
+           "“Settings” opens the settings of the selected app. Depending on the app, mHUB uses a dedicated address or triggers its “Settings…” menu item, launching the app if needed. The second method needs a permission.") +
+      note(("mHUB affiche les étapes à suivre dans Réglages Système (avant macOS 27.3 : Confidentialité et sécurité > Accessibilité). Cliquez ensuite de nouveau sur « Réglages ».",
+            "mHUB shows the steps to follow in System Settings (before macOS 27.3: Privacy & Security > Accessibility). Then click “Settings” again.")) +
       h3(("Dans la fiche", "In the details panel")) +
       bullets([("<b>Quitter</b> apparaît quand l'appli tourne.", "<b>Quit</b> appears while the app is running."),
                ("<b>Afficher dans le Finder</b> montre où elle est rangée.", "<b>Show in Finder</b> reveals where it is stored."),

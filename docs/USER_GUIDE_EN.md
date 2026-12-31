@@ -39,7 +39,7 @@ While something is installing, an "Activity" entry appears on the left. If it fa
 
 ## Open, configure, quit
 
-- "Settings" opens the app's settings, through a dedicated address or by triggering its "Settings…" menu item (the app is launched if needed). The second method requires enabling mHUB in System Settings > Privacy & Security > Accessibility.
+- "Settings" opens the app's settings, through a dedicated address or by triggering its "Settings…" menu item (the app is launched if needed). The second method needs a permission, which you can limit to that app: on macOS 27.3 or later, mHUB shows the steps beside System Settings; on earlier versions, enable mHUB in System Settings > Privacy & Security > Accessibility.
 - "Quit" appears in the panel while the app is running.
 - "Show in Finder" reveals where it is stored.
 

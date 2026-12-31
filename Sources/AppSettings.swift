@@ -1,17 +1,10 @@
 // mHUB — « Réglages » universel : ouvre la fenêtre de réglages de n'importe quelle appli installée,
-// en actionnant son élément de menu « Réglages… » (⌘,) par l'accessibilité. Aucune coopération de l'appli requise.
+// en actionnant son élément de menu « Réglages… » (⌘,) par l'API d'accessibilité. Aucune coopération de l'appli requise.
 import AppKit
 import ApplicationServices
 
 enum AppSettings {
     private static let titleRegex = try! NSRegularExpression(pattern: "(réglages|préférences|paramètres|settings|preferences|ajustes|impostazioni)", options: [.caseInsensitive])
-
-    static var trusted: Bool { AXIsProcessTrusted() }
-
-    /// Demande l'autorisation « Accessibilité » (une seule fois, dialogue système).
-    static func requestTrust() {
-        _ = AXIsProcessTrustedWithOptions(["AXTrustedCheckOptionPrompt": true] as CFDictionary)
-    }
 
     /// Actionne l'élément de réglages dans le menu de l'appli (pid). Renvoie false s'il n'est pas (encore) trouvé.
     static func press(pid: pid_t) -> Bool {
@@ -40,10 +33,21 @@ enum AppSettings {
             if args != nil { return }                      // argument de lancement : l'appli ouvre elle-même ses réglages
         } else { running?.activate() }
         guard let pid = running?.processIdentifier else { return }
-        guard trusted else { await MainActor.run { requestTrust() }; return }
+        // L'accès à cette appli suffit : depuis macOS 27.3, inutile de demander tout le Mac.
+        let id = running?.bundleIdentifier ?? Bundle(url: url)?.bundleIdentifier ?? ""
+        let name = FileManager.default.displayName(atPath: url.path).replacingOccurrences(of: ".app", with: "")
+        // Accès déjà donné à d'autres applis : on tente l'appel, macOS peut alors demander lui-même pour celle-ci.
+        guard SystemAccess.allows([id]) || SystemAccess.state == .partial else {
+            await MainActor.run { SystemAccess.ask(.apps([(name: name, id: id)])) }
+            return
+        }
         for _ in 0..<20 {
             if press(pid: pid) { return }
             try? await Task.sleep(nanoseconds: 500_000_000)
+        }
+        guard SystemAccess.allows([id]) else {
+            await MainActor.run { SystemAccess.ask(.apps([(name: name, id: id)])) }
+            return
         }
         // Pas de menu « Réglages » (appli de barre des menus sans menu principal) : on la rouvre, elle montre sa fenêtre.
         let cfg = NSWorkspace.OpenConfiguration(); cfg.activates = true

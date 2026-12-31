@@ -39,7 +39,7 @@ Pendant une installation, une entrée « Activité » apparaît à gauche. En ca
 
 ## Ouvrir, régler, quitter
 
-- « Réglages » ouvre les réglages de l'appli, par une adresse dédiée ou en actionnant son menu « Réglages… » (l'appli est lancée au besoin). La seconde méthode demande d'activer mHUB dans Réglages Système > Confidentialité et sécurité > Accessibilité.
+- « Réglages » ouvre les réglages de l'appli, par une adresse dédiée ou en actionnant son menu « Réglages… » (l'appli est lancée au besoin). La seconde méthode demande une autorisation, limitée à l'appli concernée si vous le souhaitez : avec macOS 27.3 ou plus récent, mHUB affiche les étapes à côté de Réglages Système ; avant, activez mHUB dans Réglages Système > Confidentialité et sécurité > Accessibilité.
 - « Quitter » apparaît dans la fiche quand l'appli tourne.
 - « Afficher dans le Finder » montre où elle est rangée.
 

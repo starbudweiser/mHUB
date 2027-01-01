@@ -28,11 +28,11 @@
   "date": "2026-12-03T15:04:35Z"
  },
  "TESSERaCT": {
-  "tag": "v1.1.2",
-  "version": "1.1.2",
-  "asset": "https://github.com/starbudweiser/TESSERaCT/releases/download/v1.1.2/TESSERaCT.zip",
-  "size": 42046236,
-  "date": "2026-12-31T14:23:04Z"
+  "tag": "v1.2.0",
+  "version": "1.2.0",
+  "asset": "https://github.com/starbudweiser/TESSERaCT/releases/download/v1.2.0/TESSERaCT.zip",
+  "size": 45140641,
+  "date": "2026-12-31T16:34:40Z"
  },
  "hdCLEANER": {
   "tag": "v1.9.6",
@@ -105,11 +105,11 @@
   "date": "2026-12-31T16:30:57Z"
  },
  "mDOCK": {
-  "tag": "v1.0.3",
-  "version": "1.0.3",
-  "asset": "https://github.com/starbudweiser/mDOCK/releases/download/v1.0.3/mDOCK.zip",
-  "size": 2000382,
-  "date": "2026-12-31T16:26:01Z"
+  "tag": "v1.1.0",
+  "version": "1.1.0",
+  "asset": "https://github.com/starbudweiser/mDOCK/releases/download/v1.1.0/mDOCK.zip",
+  "size": 2059769,
+  "date": "2027-01-01T01:51:32Z"
  },
  "mDOSBOX": {
   "tag": "v1.1.9",
@@ -434,11 +434,11 @@
   "date": "2026-12-25T11:08:49Z"
  },
  "sHADEX": {
-  "tag": "v1.0.2",
-  "version": "1.0.2",
-  "asset": "https://github.com/starbudweiser/sHADEX/releases/download/v1.0.2/sHADEX.zip",
-  "size": 10129596,
-  "date": "2026-12-26T12:35:10Z"
+  "tag": "v1.1.0",
+  "version": "1.1.0",
+  "asset": "https://github.com/starbudweiser/sHADEX/releases/download/v1.1.0/sHADEX.zip",
+  "size": 11665707,
+  "date": "2026-12-31T23:51:21Z"
  },
  "wCLAUDE": {
   "tag": "v1.7.0",

@@ -244,6 +244,13 @@
   "size": 44464002,
   "date": "2026-12-20T12:50:20Z"
  },
+ "mRADIO": {
+  "tag": "v1.1.0",
+  "version": "1.1.0",
+  "asset": "https://github.com/starbudweiser/mRADIO/releases/download/v1.1.0/mRADIO-1.1.0-macOS-arm64.zip",
+  "size": 1674059,
+  "date": "2027-01-01T02:01:31Z"
+ },
  "mREVIEW": {
   "tag": "v1.9.3",
   "version": "1.9.3",

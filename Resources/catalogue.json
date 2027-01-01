@@ -1,5 +1,5 @@
 {
- "version": 1798731186,
+ "version": 1798809230,
  "teamID": "35KLMK53PN",
  "owner": "starbudweiser",
  "apps": [
@@ -695,6 +695,19 @@
     "it": "Sincronizza cartelle tra il Mac e un tablet Android in modo diretto, senza server cloud."
    },
    "repo": "mSYNCH"
+  },
+  {
+   "id": "mRADIO",
+   "name": "mRADIO",
+   "bundleId": "fr.starbudweiser.mradio",
+   "category": "creative",
+   "desc": {
+    "fr": "Radios de France et du monde, depuis la barre des menus : globe, carte ou listes, favoris et titre en cours.",
+    "en": "French and world radio from the menu bar: globe, map or lists, favorites and now playing.",
+    "es": "Radios de Francia y del mundo desde la barra de menús: globo, mapa o listas, favoritos y canción en curso.",
+    "it": "Radio francesi e di tutto il mondo dalla barra dei menu: globo, mappa o elenchi, preferiti e brano in onda."
+   },
+   "repo": "mRADIO"
   },
   {
    "id": "mSCUMM",
